@@ -3,7 +3,7 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-07-17
-Last updated: 2026-08-06
+Last updated: 2026-12-12
 Purpose: Defines the accepted company, product, agent, and external-agent naming system for Scient.
 Doc type: Product truth
 
@@ -21,8 +21,9 @@ new first-party Scient package names, new product state, and new project
 metadata. It does not require a bulk rename of inherited private implementation
 identifiers. PapiLab remains only where required for migration compatibility or
 historical truth. The public website cutover is complete in its independently
-owned repository, while the native Scient agent is still planned rather than
-implemented.
+owned repository. The native Scient agent is implemented and integrated in
+Desktop. Availability depends on the platform and the qualified agent
+release.
 
 ## Decision
 
@@ -32,8 +33,8 @@ Yaacov selected the following forward product identity on 2026-07-17:
 |---|---|---|
 | Company and product umbrella | **ScientFactory** | The company, website owner, and future umbrella for Scient and possible later products |
 | Scientific workspace application | **Scient** | The local-first scientific workspace researchers open and use |
-| Native first-party research agent | **Scient** | The owned first-party agent that works inside the Scient app; its refreshed implementation foundation remains unselected |
-| Independently connected products | **External agents** | OpenCode, Codex, Claude, Droid, and other agents that retain their own identity and access paths |
+| Native first-party research agent | **Scient** | The owned first-party agent that works inside the Scient app |
+| Independently connected products | **External agents** | OMP, OpenCode, Codex, Claude, Droid, and other agents that retain their own identity and access paths |
 | Primary website | **scientfactory.com** | The company and product website; deployment cutover is separate execution work |
 
 The application and native agent intentionally share the public name
@@ -82,7 +83,8 @@ forms are acceptable technical vocabulary, not additional public brands.
 The shared public name does not collapse the architecture:
 
 > The Scient app owns the scientific project and accepted state. The Scient
-> agent performs bounded work and proposes changes.
+> agent performs work within the authority the researcher grants and makes
+> its changes visible for review.
 
 The Scient agent and every external agent may retain useful execution state,
 including sessions, transcripts, logs, caches, and native checkpoints. None of
@@ -125,8 +127,8 @@ from supported `.papilab/project.json` projects.
 
 ## Technical Naming
 
-The implemented app and project-init surfaces use these names. Agent-specific
-rows remain reserved for the planned native Scient agent:
+These names define the conventions for the app, project metadata, and native
+Scient agent:
 
 | Surface | Target direction |
 |---|---|
@@ -141,12 +143,11 @@ rows remain reserved for the planned native Scient agent:
 | Application-specific environment variables | `SCIENT_APP_*` where qualification is required |
 | Agent-specific environment variables | `SCIENT_AGENT_*` |
 | Application profile | `scient` and a separate development profile |
-| Agent home/profile | A dedicated `scient-agent` location, isolated from the app and external OpenCode |
+| Agent home/profile | A dedicated `scient-agent` location, isolated from the app, external OMP, external OpenCode, and every other external agent |
 | Agent scratch workspaces | `scient-agent-workspaces` |
 
-The Scient-agent home and scratch-workspace names remain planned until that
-runtime exists. Any material change to the public identity returns to this
-document for owner review.
+Any material change to the public identity returns to this document for owner
+review.
 
 ## Repository Topology
 
@@ -156,39 +157,36 @@ The owned topology is:
 |---|---|
 | GitHub organization | `ScientFactory` |
 | Parent product and documentation repository | `ScientFactory/Scient` |
-| Supported continuity desktop repository | `ScientFactory/scient-desktop` |
-| Private T3-derived successor candidate | `ScientFactory/scient-desktop-next` |
+| Current desktop source and releases | `ScientFactory/scient-desktop` |
 | Owned first-party agent source repository | `ScientFactory/scient-agent` |
 | Public website repository | `ScientFactory/ScientFactory-website` |
 
-The `ScientFactory` GitHub organization was created on 2026-07-17 and owns all
-five repositories. The agent source repository is named `scient-agent` now by
-explicit owner decision, even though the native agent product is not yet
-implemented. Its current history preserves official OpenCode as fetch-only
-upstream, Git ancestry, licenses, attribution, inherited-core traceability, and
-reviewed update history. That preserved history is evidence rather than an
-automatic selection of the future native foundation. External OpenCode remains
-a distinct external agent regardless of repository topology.
+The `ScientFactory` GitHub organization was created on 2026-07-17.
+[ADR-0005](../architecture/decisions/ADR-0005-t3-derived-desktop-foundation.md)
+records the choice of T3 as the desktop foundation.
+The [agent repository](https://github.com/ScientFactory/scient-agent/blob/main/SCIENT.md)
+tracks the native agent's Oh My Pi foundation. External OMP and external
+OpenCode remain distinct external-agent identities regardless of repository
+topology or shared source lineage with native Scient.
 
 ## Current State
 
 After the verified rename:
 
 - Scient is the active parent repository and implemented desktop identity.
-- `ScientFactory` owns `Scient`, `scient-desktop`, `scient-desktop-next`,
-  `scient-agent`, and `ScientFactory-website`.
 - `@scientfactory/project-init` and `.scient/` are the implemented first-party
   project-initiation names; PapiLab inputs are accepted only by the documented
   migration path.
-- The Scient agent is planned but not implemented.
-- The broader scientific project format, agent gateway, and first vertical
-  slice remain unbuilt.
+- The T3-derived Scient Desktop is released from
+  [`ScientFactory/scient-desktop`](https://github.com/ScientFactory/scient-desktop).
+- The native Scient agent is available through Desktop where a qualified
+  release exists. The [PRD](PRD.md#outstanding-gaps-dated-2026-11-22) tracks
+  the dated implementation gaps for the scientific workspace.
 - The public website is deployed from `ScientFactory-website:main` to
   `scientfactory.com` through Cloudflare Pages.
 
 Do not rewrite historical LitRev or PapiLab evidence as though it occurred
-under Scient. Do not infer a finished Scient-agent runtime from the owned
-`scient-agent` repository name.
+under Scient.
 
 ## Forward Naming And Compatibility Policy
 
@@ -207,11 +205,9 @@ boundary:
   specific migration or recovery reason and a verifiable retirement condition
   before it is removed. No sunset date is implied by this policy.
 
-The current continuity application's inherited private workspace packages
-retain `@synara/*`; `SYNARA_*`
-compatibility variables, Effect or service identifiers, upstream names,
-persistence identifiers, and OpenCode internals are also not unfinished
-LitRev/PapiLab rename work. They remain subject to the historical
+The legacy continuity application's inherited workspace packages used
+`@synara/*`. Compatibility variables such as `SYNARA_*`, service identifiers,
+upstream names, persistence identifiers, and OpenCode internals follow the historical
 inherited-source boundary in
 `../architecture/decisions/ADR-0001-synara-opencode-foundation-and-scient-ownership-boundary.md`,
 the accepted forward boundary in

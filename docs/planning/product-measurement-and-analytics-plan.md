@@ -3,7 +3,7 @@
 Status: Proposed
 Owner: Yaacov
 Created: 2026-08-09
-Last updated: 2026-09-06
+Last updated: 2026-12-12
 Purpose: Defines the proposed product-measurement contract, privacy boundary, implementation sequence, event catalog, KPI model, dashboard portfolio, and activation gates for Scient.
 Doc type: Planning note
 
@@ -12,7 +12,7 @@ Doc type: Planning note
 This document owns the cross-repository plan for measuring how Scient is used
 and whether it creates reliable researcher value. It does not make planned
 events, dashboards, privacy controls, or retention jobs implemented behavior.
-The accepted [Product Requirements](../product/PRD.md), draft [Product
+The accepted [Product Requirements](../product/PRD.md), [Product
 Philosophy](../product/product-philosophy.md), and accepted [T3-derived desktop
 foundation decision](../architecture/decisions/ADR-0005-t3-derived-desktop-foundation.md)
 govern conflicts.

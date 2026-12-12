@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Maps the Scient documentation structure and where each kind of information belongs.
 Doc type: Repo orientation
 
@@ -24,7 +24,7 @@ turn the sibling repositories into a monorepo.
 
 Start here:
 
-- [Collaborator onboarding](onboarding.md) - ordered project journey, repository tour, and contribution-area reading routes.
+- [Collaborator onboarding](onboarding.md) - a short introduction and starting points by task.
 - [Documentation policy](documentation-policy.md) - documentation rules, metadata, statuses, and placement policy.
 - [Scient documentation system and publishing](planning/scient-documentation-system-and-publishing.md) - accepted repository-family authority, public Docs direction, implementation sequence, completed corpus decisions, remaining review gates, and deferred choices; recurring rules are promoted into the documentation policy and repository-local guidance.
 - [Product requirements](product/PRD.md) - canonical product direction.
@@ -35,7 +35,7 @@ Start here:
 - [Scient capability map](product/scient-capability-map.md) - compact routing
   from stable cross-product capability families to current implementation,
   Help, architecture, roadmap, and dependency owners.
-- [Product philosophy](product/product-philosophy.md) - draft durable product principles; the accepted PRD governs conflicts.
+- [Product philosophy](product/product-philosophy.md) - what Scient should help people accomplish.
 - [Technology stack](architecture/technology-stack.md) - current proposed stack direction.
 - [Idea inbox](planning/idea-inbox.md) - lightweight intake for unresolved ideas
   before they are evaluated and routed.
@@ -55,16 +55,16 @@ Start here:
 - [First vertical-slice implementation plan](planning/first-scient-vertical-slice-implementation-plan.md) -
   superseded Synara-specific plan preserved for historical reasoning and
   completed project-initiation evidence.
-- [Scient and external agents implementation plan](planning/scient-and-external-agents-implementation-plan.md) - proposed plan for selecting a refreshed foundation, building one owned Scient agent, using bounded specialist workers when justified, and preserving external agents independently.
-- [Scient-agent foundation and capability investigation](research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md) - current Pi/OpenCode foundation comparison, broader source findings, long-term one-agent direction, worker options, and explicit non-decisions.
+- [Scient and external agents implementation plan](planning/scient-and-external-agents-implementation-plan.md) - earlier proposal for the native agent and external-agent independence. See [product identity](product/scient-product-identity.md) for the accepted direction.
+- [Scient-agent foundation and capability investigation](research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md) - August 2026 comparison of Pi and OpenCode and the options considered.
 - [PapiLab-to-Scient rename execution record](planning/papilab-to-scient-rename-execution-plan.md) - historical migration, compatibility, rollback, and deferred-public-cutover record.
 - [LitRev-to-PapiLab rename execution plan](planning/litrev-to-papilab-rename-execution-plan.md) - historical intermediate identity migration, verification, and rollback record.
 - [Architecture](architecture/README.md) - architecture direction, future architecture homes, and decisions.
-- [Design](design/README.md) - future home for product design principles and UI guidance.
+- [Product design principles](design/product-design-principles.md) - how working in Scient should feel.
 - [Quality](quality/README.md) - quality principles and testing philosophy.
 - [Planning](planning/README.md) - plans that guide upcoming work.
 - [Documentation disposition ledger](planning/documentation-disposition-ledger-2026-08-28.md) - temporary reviewed migration dispositions and pilot/retirement gates for the generated Markdown inventory.
 - [Research](research/README.md) - external source evaluations, spikes, visual references, and raw or synthesized research.
 - [Development](development/README.md) - implemented contributor setup and
   future code, command, testing, and configuration documentation.
-- [Operations](operations/README.md) - active maintenance procedures, beginning with upstream monitoring, review, and selective intake.
+- [Operations](operations/README.md) - shared contribution rules, release authority and upstream intake.

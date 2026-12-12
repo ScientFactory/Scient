@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-11-28
+Last updated: 2026-12-12
 Purpose: Entry point for the Scient product and project repository.
 Doc type: Repo orientation
 
@@ -86,7 +86,7 @@ promotion, release, deployment, and worktree rules.
 
 Start here:
 
-- [Collaborator onboarding](docs/onboarding.md) - read this first for the project journey, repository tour, and role-specific reading paths.
+- [Collaborator onboarding](docs/onboarding.md) - a short introduction and starting points by task.
 - [Documentation index](docs/README.md) - map of the repository's documentation areas.
 - [Documentation policy](docs/documentation-policy.md) - rules for document authority, status, evidence, and placement.
 - [Product requirements](docs/product/PRD.md) - accepted product direction.

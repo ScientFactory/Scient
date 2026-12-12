@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-07-31
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Provides the repeatable setup procedure for an internal contributor's local multi-repository ScientFactory workspace.
 Doc type: Operational procedure
 
@@ -97,8 +97,8 @@ If an explicit clone is interrupted, inspect the destination before retrying;
 
 ## Start Working
 
-Open the plain parent directory—not only one child checkout—as the editor or
-agent workspace. Before changing anything:
+For work across repositories, open the plain parent directory as the
+editor or agent workspace. Before editing, follow these steps.
 
 1. Read `Scient/AGENTS.md`.
 2. Identify which child repository owns the task.
@@ -109,28 +109,25 @@ agent workspace. Before changing anything:
 6. Use separate branches, commits, and pull requests for changes spanning more
    than one repository, and state their dependency order explicitly.
 
-Dependency installation is repository-specific and intentionally excluded from
-the bootstrap. Follow the current instructions in each repository rather than
-assuming one workspace-wide package command.
+Follow each repository's instructions to install its dependencies.
 
 The setup commands create only each ScientFactory-owned `origin`. They do not
-create donor remotes. Before performing upstream intake, follow the owning
-repository's `UPSTREAM.md` and verify that its official `upstream` fetch URL
-is correct and its push URL is `DISABLED`.
+create donor remotes. For [upstream intake](../operations/upstream-intake.md),
+follow the relevant Desktop or Agent procedure. Verify the official
+`upstream` fetch URL and confirm the push URL is `DISABLED`.
 
 ## Troubleshooting
 
 ### GitHub CLI is not authenticated
 
-Run `gh auth login`, confirm the intended account and Git protocol, and rerun
-the bootstrap. Origin validation errors never print the configured remote URL,
-and the command never prints or stores credentials.
+Run `gh auth login`, confirm the intended account and Git protocol, then
+retry the affected clone command.
 
 ### A destination already exists
 
 Do not delete or rename it automatically. Read the reported path, inspect its
 contents and `origin`, and decide whether it is the intended checkout or
-unrelated work. The bootstrap fails closed so it cannot overwrite unique work.
+unrelated work.
 
 ### A repository is unavailable
 
