@@ -3,19 +3,13 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-07-17
-Purpose: Defines where Scient product design documentation should live.
+Last updated: 2026-12-12
+Purpose: Points to the principles and guidance behind Scient's design.
 Doc type: Repo orientation
 
-Use this folder for product design principles, interaction guidance, accessibility expectations, and UI direction once those documents have real content.
+The [design principles](product-design-principles.md) describe how Scient
+should feel. The [product philosophy](../product/product-philosophy.md)
+explains what matters, and the [PRD](../product/PRD.md) defines requirements.
 
-Current files:
-
-- `product-design-principles.md` - placeholder for future product design principles.
-- `ux-ui-notes.md` - early staging area for UX/UI observations before they become durable design guidance.
-- `chat-interface-ux.md` - early surface-specific notes for chat and streaming conversation UX.
-
-Do not use this folder as:
-
-- implemented UI behavior
-- generic visual inspiration storage
+Desktop owns [UI guidance](https://github.com/ScientFactory/scient-desktop/blob/main/docs/internals/10_web-ui.md)
+and [how chat preserves the reader's place](https://github.com/ScientFactory/scient-desktop/blob/main/docs/internals/chat-scrolling-and-motion.md).

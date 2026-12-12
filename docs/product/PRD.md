@@ -3,7 +3,7 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-11-28
+Last updated: 2026-12-12
 Purpose: Defines Scient's product direction, core capabilities, user experience principles, and product constraints.
 Doc type: Product truth
 
@@ -12,7 +12,12 @@ Version: v2
 Yaacov accepted PRD v2 on 2026-11-28. It supersedes [PRD v1](PRD-v1.md). The
 [Desktop comparison](../planning/prd-vs-desktop-review-2026-11-22.md) and
 [review synthesis](../planning/prd-candidate-review-synthesis-2026-11-22.md)
-record the evidence and reasoning behind the replacement.
+record the reasoning behind that revision.
+
+On 2026-12-12 Yaacov amended the [scope](#deferred-scope-and-non-goals)
+and [permission default](#researcher-ownership-and-control). Full access
+remains the initial default, superseding the bounded default in decision
+D1 of the November synthesis.
 
 ## Document Rules
 
@@ -501,15 +506,12 @@ reliability surface for reading, organizing, writing, evidence review,
 analysis review, citation editing, figure correction, and final
 ownership of scientific outputs.
 
-Defaults must be safe for irreplaceable work without training researchers
-to click through prompts. New threads start in a bounded mode: ordinary
-reads and edits inside the project proceed with automatic recovery
-points, while destructive, outside-project, credentialed, network-writing,
-and operating-system-automation actions wait for approval. Unattended full
-access is an explicit, remembered choice per thread or project, never a
-silent starting point. If an agent cannot honor the bounded mode,
-Scient offers a compatible agent or asks for broader permission before
-work starts.
+Full access is the initial default for new threads unless institutional
+policy limits the available modes. Researchers can choose more supervision
+and change their defaults. Show the effective mode and honor it throughout
+the work. In Full access, let agents carry out the requested work without
+additional Scient approval prompts. Make changes easy to inspect and
+recover. Recovery support is independent of permission to act.
 
 ### Connected Research Material
 
@@ -653,8 +655,8 @@ is recorded. Remove an item in the change that closes it.
   and checkpoint rewind are the shipped parts of the lifecycle.
   Checkpoints and rewind cover Git repositories only; plain folders and
   files outside repositories have no recovery point.
-- **Defaults:** the initial permission default is Full access; Scient
-  Agent runs only in full access, with computer control on by default.
+- **Mode support:** Scient Agent supports only Full access and has
+  computer control on by default.
 - **Memory:** no project memory or decisions record; conversation
   handoffs are budgeted selections of real history.
 - **Collaboration:** guest links are beta and need a reachable Connect
@@ -910,7 +912,7 @@ the project, export, archive, and recover.
 ### Code, Notebooks, And Analysis Runs
 
 Scient should support scripts, notebooks kept as portable notebook
-files, approved local code execution in stateful sessions, analysis
+files, permitted local code execution in stateful sessions, analysis
 parameters, method notes, run logs, generated outputs, and run history.
 Agents may join a researcher's session or use their own, and may run
 analysis through any execution path the project allows; whatever the
@@ -984,7 +986,7 @@ external editing.
 
 ### Agent-Assisted Analysis And Artifact Work
 
-Agents may help clean data, write or revise code, run approved analyses,
+Agents may help clean data, write or revise code, run permitted analyses,
 summarize results, generate tables, create figures, flag stale outputs,
 suggest methods, and propose artifact updates.
 
@@ -1067,7 +1069,7 @@ or protocol ancestry.
 Scient and supported external agents should perform bounded project work
 inside the same project workspace researchers use. They should be able to
 organize sources, extract evidence, write and edit files, revise drafts,
-write and run code, run approved local tools, create analyses and
+write and run code, run permitted local tools, create analyses and
 figures, update citations, identify gaps, prepare artifacts, and assist
 with scientific or methodological knowledge.
 
@@ -1101,15 +1103,11 @@ waiting for approval, and what can resume or roll back. Delegated and
 background work, including subagents, inherits the same attribution,
 stopping, and recovery contract as foreground work.
 
-Permission modes are the researcher's standing instruction for how much
-an agent may do unasked. New threads start in the bounded default
-described under Researcher Ownership And Control; broader modes —
-including provider "auto" modes in which a second model reviews actions,
-and full unattended access — are explicit choices, visible per thread,
-and must be named for what they are. A mode in which an AI reviewer
-approves actions is a distinct product decision from human supervision
-and must not be presented as equivalent to it. Continued and background
-work respects the same authority ceiling.
+The [thread's permission mode](#researcher-ownership-and-control) applies
+to foreground, delegated, and background work. Distinguish automatic
+review by a model from human supervision. When a provider cannot honor
+the selected mode, explain the limitation and offer compatible options
+before work starts.
 
 Unattended work needs bounds a researcher can set before it starts:
 spending, run counts, and time limits per thread, scheduled task, or
@@ -1128,10 +1126,10 @@ researcher grants them; a thread they start or steer cannot run with more
 permission than the mode chosen for them, and capabilities that require
 an in-Scient caller stay unavailable to them.
 
-Agents, integrations, collaborators, and local tools should not widen
-their own authority. High-impact actions need permission scope, review
-state, provenance, and recovery paths before they affect trusted project
-work.
+Agents, integrations, collaborators, and local tools should stay within
+their granted authority. For consequential changes, record what happened,
+who acted, what was checked, and what can be restored. Review can be
+delegated and does not require a separate approval step.
 
 Reusable agent know-how ships as skills: inspectable guidance that
 researchers can enable per project, write themselves, or receive in
@@ -1373,25 +1371,14 @@ only in a connector's transcript.
 
 ## Deferred Scope And Non-Goals
 
-Scient should not try to fully replace every adjacent research tool in
-its first product shape. It may include reference management, writing,
-source screening, analysis, figures, collaboration, and export, but it
-should not initially become a full Zotero replacement, full Overleaf
-replacement, full Jupyter replacement, full ELN, full enterprise
-systematic-review platform, full statistics package, full
-workflow-pipeline platform, full repository platform, complete
-journal-submission system, or full mobile-parity product.
+Researchers should be able to choose to work entirely in Scient or
+continue using their preferred tools alongside it. Build complete
+workflows incrementally and keep interoperability a first-class capability.
 
-Bounded versions of several neighbors are shipped and stay bounded:
-Overleaf two-way sync (a continuation path, not a replacement),
-Jupyter-compatible notebook files (not a notebook platform),
-systematic-review screening with PRISMA accounting (not an enterprise
-review platform), and institutional managed policy (machine
-administration, not an enterprise collaboration tier).
-
-Deferred does not mean irrelevant. These areas should remain compatible
-paths, integration targets, or later product expansions when they
-strengthen the core project workflow.
+The initial scope includes two-way Overleaf sync, Jupyter-compatible
+notebook files, systematic-review screening with PRISMA accounting, and
+institutional managed policy. Matching every feature of specialized
+tools, enterprise platforms, or the desktop app on mobile can wait.
 
 Non-goals, not deferrals:
 
@@ -1433,8 +1420,8 @@ implementation decisions against this PRD:
   material remains visible instead of being silently normalized into
   false certainty — including results whose dependencies Scient cannot
   fully know.
-- Defaults are safe for irreplaceable research data; broader authority
-  is always an explicit, visible, revocable choice.
+- Researchers can see and change their permission mode. Agents respect
+  it throughout the work, including after delegation or resumption.
 - External tools, formats, and services extend the Scient project
   without defining its core model or becoming its only source of truth.
 - Deferred areas are clearly compatible paths or later expansions, not
@@ -1471,10 +1458,7 @@ when the product direction requires it:
   suggestion, review, attribution, revocation — and what does it require
   of project-file cloud mirroring, including offline behavior, conflicts,
   and restore?
-- Which exact action classes require approval in the bounded default
-  mode, including package/environment installation initiated by an
-  agent — and what is the plain-folder recovery mechanism that lets
-  ordinary edits proceed without a prompt?
+- How should researchers recover changes in a plain folder without Git?
 - What parser strategy extends passage-level provenance beyond selectable
   text (scanned PDFs, figures, tables) without making parser output the
   canonical product model?

@@ -84,7 +84,7 @@ Use the narrowest accurate type:
 
 ## Placement Rules
 
-Keep product truth in `docs/product/`.
+Keep product truth in `docs/product/` and the cross-product [design principles](design/product-design-principles.md) in `docs/design/`.
 
 Keep architecture direction in `docs/architecture/`.
 

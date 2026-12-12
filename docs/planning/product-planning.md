@@ -3,15 +3,15 @@
 Status: Draft
 Owner: Yaacov
 Created: 2026-06-28
-Last updated: 2026-08-12
+Last updated: 2026-12-12
 Purpose: Tracks current product planning after the accepted PRD, including candidate features, open product questions, and cross-document handoffs.
 Doc type: Planning note
 
 ## Document Rules
 
-This file is not product truth. The accepted product direction lives in
-`docs/product/PRD.md`; evolving product principles live in the draft
-`docs/product/product-philosophy.md`.
+The [PRD](../product/PRD.md) defines accepted product direction. The
+[product philosophy](../product/product-philosophy.md) explains the principles
+behind it.
 
 Use this file to plan what may become product work later: candidate capabilities, unresolved product questions, feature-level tradeoffs, and handoffs to architecture, design, quality, research, or implementation docs. Active product sequencing lives in `product-roadmap.md`.
 
