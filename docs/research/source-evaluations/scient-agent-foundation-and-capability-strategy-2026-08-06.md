@@ -1,11 +1,14 @@
 # Scient Agent Foundation And Capability Strategy Investigation
 
-Status: Draft
+Status: Historical
 Owner: Yaacov
 Created: 2026-08-06
-Last updated: 2026-08-06
-Purpose: Records the current source-backed comparison of candidate Scient-agent foundations, specialist workers, and capability sources without selecting a final foundation or worker architecture.
+Last updated: 2026-12-12
+Purpose: Preserves the August comparison of agent foundations and possible specialist workers.
 Doc type: Research evidence
+
+The foundation question was settled on 2026-09-22 in [ADR-0007](../../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md).
+The text below records the earlier proposal. See the [runtime guide](../../architecture/agent-runtime.md) for current owners.
 
 ## Authority And Decision Status
 

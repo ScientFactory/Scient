@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Defines where Scient architecture direction, future architecture homes, and decisions belong.
 Doc type: Repo orientation
 
@@ -17,9 +17,7 @@ Current documents:
   choices into accepted architecture.
 - `local-first-sync.md` - future home for local-first and sync architecture.
 - `collaboration-model.md` - future home for collaboration architecture.
-- `agent-runtime.md` - future home for detailed Scient and external-agent runtime
-  architecture; ADR-0005 preserves the high-level agent boundary established
-  by superseded ADR-0001.
+- [Agent runtime](agent-runtime.md) - source decision, product boundaries and implementation guides.
 - `security-and-permissions.md` - early security, trust-boundary, and permission principles.
 - `decisions/` - accepted architecture decision records covering the inherited
   foundations, Scient-owned scientific boundary, standalone source-repository

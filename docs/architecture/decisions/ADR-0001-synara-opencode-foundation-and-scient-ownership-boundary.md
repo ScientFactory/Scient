@@ -3,9 +3,11 @@
 Status: Superseded
 Owner: Yaacov
 Created: 2026-07-16
-Last updated: 2026-08-02
+Last updated: 2026-12-12
 Purpose: Records the decision to use owned Synara-derived source as Scient's application foundation and owned OpenCode-derived source as the foundation for Scient while keeping external agents and canonical scientific state separately owned.
 Doc type: Architecture decision
+
+For the subsequent agent source decision, see [ADR-0007](ADR-0007-oh-my-pi-scient-agent-foundation.md).
 
 ## Successor
 

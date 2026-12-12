@@ -1,11 +1,14 @@
 # Scient And External Agents Implementation Plan
 
-Status: Proposed
+Status: Historical
 Owner: Yaacov
 Created: 2026-07-17
-Last updated: 2026-08-06
-Purpose: Defines the end-to-end implementation plan for one owned Scient agent, its still-open native-foundation selection, transitional specialist workers, and independently connected external agents.
+Last updated: 2026-12-12
+Purpose: Preserves the August integration proposal and its reasoning about independent agents.
 Doc type: Planning note
+
+The foundation question was settled on 2026-09-22 in [ADR-0007](../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md).
+The text below records the earlier proposal. See the [runtime guide](../architecture/agent-runtime.md) for current owners.
 
 ## Goal
 
