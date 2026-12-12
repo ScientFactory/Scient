@@ -3,8 +3,8 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-07-07
-Last updated: 2026-08-28
-Purpose: Defines the evergreen source-ownership, adaptation, upstream-update, and divergence strategy for the current T3-derived desktop, the still-open Scient-agent foundation, historical Synara evidence, and other open-source inputs used by Scient.
+Last updated: 2026-12-12
+Purpose: Guides source ownership, adaptation and divergence for Scient Desktop and the Scient agent.
 Doc type: Planning note
 
 ## Document Rules
@@ -55,7 +55,7 @@ initiation, Sources, PDF, safe text editing, universal file opening,
 freshness, rich chat math/diagrams/charts, interactive HTML, browser PDF export,
 LaTeX, generated documents, MATLAB analysis, and selected skills. It still does
 not establish the complete canonical scientific project/memory model, cloud
-sync plane, manuscript platform, Artifact Studio, or native Scient agent.
+sync plane, manuscript platform or Artifact Studio.
 
 Current implementation and forward source roles are:
 
@@ -68,19 +68,9 @@ Current implementation and forward source roles are:
   shell: Zotero-family components for source/PDF work, Zettlr/Overleaf/Quarto
   for writing/export expectations, Jupyter-style tools for analysis
   compatibility, and ELN/RDM tools for protocol/lab/repository references;
-- preserve `ScientFactory/scient-agent` as the owned repository and historical
-  OpenCode-derived source evidence for the planned first-party **Scient agent**;
-- select the refreshed native-agent foundation only through the future gate in
-  the [Scient and external agents implementation plan](scient-and-external-agents-implementation-plan.md),
-  using then-current Pi, OpenCode, and any equivalently qualified evidence;
-- preserve external OpenCode and the other inherited external-agent paths as
-  separate choices rather than aliases for Scient;
-- use Pi, OpenCode, Hermes, Codex, Goose, OpenHands, Aider, and later sources as
-  capability or architecture inputs according to the
-  [2026-08-06 foundation investigation](../research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md),
-  without treating an analytical recommendation as an owner decision;
-- build any later Scient-agent gateway as new Scient and Scient Agent work
-  after the desktop foundation, not as migration parity.
+- maintain the Scient agent against Oh My Pi under [ADR-0007](../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md).
+  The [maintainer guide](https://github.com/ScientFactory/scient-agent/blob/main/SCIENT.md)
+  owns the update procedure. Keep external agents independent.
 
 Scient's long-term target is one owned first-party agent whose essential
 capabilities may be derived from several sources. Early specialist workers are
@@ -145,9 +135,7 @@ The actual monitoring, review, and intake workflow lives in
 ### Owned-Source Remote Topology
 
 Scient owns standalone writable desktop and agent-source repositories derived
-from original projects. The current agent repository is OpenCode-derived, but
-its future refreshed foundation and any rebootstrap method remain unselected.
-Any selected foundation, retained fork, or separately maintained worker must
+from original projects. Any selected foundation, retained fork, or separately maintained worker must
 receive an explicit owned-repository, provenance, license, and upstream-authority
 decision. This is an ownership and safety rule; it does not require immediate
 source divergence.
@@ -180,9 +168,7 @@ Keep change lanes separable where practical:
 
 The active T3-derived application carries Scient identity and domain UI while
 preserving explicit compatibility values and upstream lineage. The retired
-Synara-derived app receives no new scientific features. The native-agent
-foundation, once selected, becomes inherited source
-inside one Scient agent rather than a separately branded engine beneath it.
+Synara-derived app receives no new scientific features. Oh My Pi supplies the inherited core of the Scient agent.
 Scient therefore needs its own product, configuration, session, release, and
 update identity while all retained source remains traceable for maintenance and
 attribution. External OpenCode and other external agents remain independently
@@ -242,34 +228,11 @@ architecture.
 
 ## Scient-Agent Foundation And Capability Evaluation
 
-The native-agent foundation must be selected from freshly fetched official
-sources when the implementation lane opens. The current finalists are Pi and
-OpenCode; the evidence and proof matrix live in the
-[2026-08-06 investigation](../research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md).
-Neither the current OpenCode-derived checkout nor the report's provisional Pi
-preference is an accepted future baseline.
-
-Foundation selection and worker selection are separate decisions. A smaller
-native foundation may justify a bounded OpenCode coding worker or Hermes
-research worker; an OpenCode-derived native agent may make a second OpenCode
-worker redundant. Codex, Goose, OpenHands, and future candidates remain
-available for focused proofs rather than automatic integration.
-
-All worker execution work is deferred until the native Scient path and gateway
-work without it, including:
-
-- bundling or maintaining a worker runtime;
-- implementing worker transport or ACP/MCP adapters;
-- testing approval, cancellation, tool-event, session, and recovery behavior;
-- enforcing and proving project, filesystem, process, network, credential, and
-  recursive-delegation boundaries;
-- deciding worker runtime-state, update, distribution, and credential isolation;
-  and
-- deciding whether a capability should remain delegated, become native, or be
-  rejected.
-
-The completed source inspections remain research input, not implementation
-commitments.
+[ADR-0007](../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md) settles the source choice. Assess any proposed
+specialist worker on its own merits. Consider the capability it adds,
+the cost of distribution and updates, isolation of credentials and state,
+and how users can cancel or recover work. The [August comparison](../research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md)
+records alternatives considered at the time.
 
 Stop relying on a forked workbench if it forces Scient to model research projects
 as coding sessions, Git worktrees, provider chats, or engine-owned artifacts.
@@ -280,11 +243,7 @@ as coding sessions, Git worktrees, provider chats, or engine-owned artifacts.
   bundled dependency.
 - Source-depth review of the exact selected T3 baseline and its Scient
   integration seams. Historical Synara evidence remains relevant to continuity
-  and capability comparison. Fresh Pi/OpenCode foundation comparison and any
-  selected worker review belong to the later Scient-agent work.
-- Same-model and deterministic comparison of native-foundation finalists,
-  including safety, cancellation, recovery, event fidelity, desktop/remote
-  clients, packaging, and a rehearsed upstream update.
+  and capability comparison.
 - Source-depth and license review of the science-app components that may become
   more than references, especially Zotero Reader, Zotero Document Worker,
   Paperlib, Tropy, Zettlr, Overleaf, JupyterLab Desktop, Stencila, and the ELN
@@ -303,8 +262,6 @@ as coding sessions, Git worktrees, provider chats, or engine-owned artifacts.
 - Can the active T3-derived application host successive science-facing slices
   without leaking coding-product assumptions into the Scient project kernel,
   and can it keep absorbing bounded current T3 ranges at an acceptable cost?
-- Which freshly inspected native-agent foundation best balances coding quality,
-  ownership, safety, remote clients, provider neutrality, and update cost?
 - Which inherited foundation modules can remain close to upstream, and which
   Scient-owned capabilities require deliberate divergence?
 - Which specialist-worker capability, if any, is valuable enough to justify an
@@ -316,7 +273,7 @@ as coding sessions, Git worktrees, provider chats, or engine-owned artifacts.
   should Scient build/choose simpler PDF and extraction components while using
   Zotero as a reference and compatibility target?
 - What is the exact minimal agent gateway event model?
-- Which agent actions can be pre-approved, and which require explicit review?
+- How can each integration honor the [permission mode](../product/PRD.md#researcher-ownership-and-control) the researcher chose?
 - What source fixture best tests evidence, drafting, analysis, and recovery
   without expanding the first build too much?
 - Which additional decisions from this strategy are hard enough to reverse that
