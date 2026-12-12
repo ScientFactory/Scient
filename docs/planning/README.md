@@ -59,7 +59,7 @@ Current planning docs:
 - `first-scient-vertical-slice-implementation-plan.md` - superseded
   Synara-specific source-tracing and implementation plan, preserved for its
   reasoning and completed project-initiation evidence.
-- `scient-and-external-agents-implementation-plan.md` - earlier proposal for the native agent. See [product identity](../product/scient-product-identity.md) for the accepted direction.
+- `scient-and-external-agents-implementation-plan.md` - historical proposal. See [ADR-0007](../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md) for the accepted direction.
 - `t3-foundation-migration-plan.md` - historical destination, capability
   dispositions, proof gates, cutover, and documentation-transition record for
   replacing the Synara-derived desktop with the current ancestry-preserving

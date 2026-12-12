@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-07-16
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Defines the current sequence of coherent Scient product outcomes without turning technology experiments into the product roadmap.
 Doc type: Planning note
 
@@ -45,10 +45,9 @@ the first coherent scientific-project experience can depend on:
 2. keep document, computing, and artifact work on their distinct proposed
    owners while sharing file, revision, presentation, execution, and artifact
    seams;
-3. review, realign, and qualify the stateful Python/compute candidate in draft
-   [desktop PR #129](https://github.com/ScientFactory/scient-desktop/pull/129),
-   then add the missing data path and durable artifact-to-chat continuity
-   without rebuilding its accepted foundations; and
+3. test that a result from [scientific computing](https://github.com/ScientFactory/scient-desktop/blob/main/docs/user/scientific-computing.md)
+   can be traced back to the data and run that produced it after reopening
+   the project, and
 4. use these capabilities in the first end-to-end scientific project slice
    rather than accumulating unrelated format demos.
 
@@ -62,11 +61,8 @@ decisions.
 A researcher can open a small local scientific project, add source material
 manually, delegate one bounded task to **Scient**, inspect the context and
 proposed result, accept or reject it, and reopen the project without losing its
-scientific meaning or history. The Scient agent is one owned first-party agent;
-it is not a thin shell over separately authoritative engines. Its refreshed
-native source foundation remains unselected until the implementation-time gate
-in the
-[Scient and external agents implementation plan](scient-and-external-agents-implementation-plan.md).
+scientific meaning or history. The first-party agent uses Oh My Pi under
+[ADR-0007](../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md).
 
 The slice combines:
 
@@ -132,7 +128,7 @@ not replace deterministic component checks or comparable agent measurements.
   second rich project, followed by the selected Cancer Biology replication.
 - Prove BIDS ingestion and one behavioral result with OpenNeuro Flanker before
   activating NARPS as the fourth and flagship neuroscience project.
-- Once the Scient-agent execution path is runnable, connect a small
+- Connect a small
   AstaBench-wrapped DiscoveryBench validation subset. Keep it parallel to, and
   non-blocking for, the rich-project sequence.
 - Add scientific capabilities through the Scient-owned layer as real needs

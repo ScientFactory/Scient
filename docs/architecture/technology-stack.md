@@ -3,7 +3,7 @@
 Status: Proposed
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Records Scient's current technology stack direction and open implementation decisions.
 Doc type: Architecture direction
 
@@ -69,7 +69,7 @@ The core architectural rule is:
 
 `../product/scient-product-identity.md` accepts ScientFactory as the company
 and Scient as both app and native-agent name. Technical text distinguishes the
-Scient app from the planned Scient agent where needed.
+Scient app from the Scient agent where needed.
 
 ## Stack Summary
 
@@ -88,9 +88,8 @@ Scient app from the planned Scient agent where needed.
 | Sync | Local-first project-state-to-cloud sync | Under evaluation; storage and sync engines not selected or scaffolded |
 | Current application foundation | Standalone Scient-owned, literal-ancestry T3-derived source | Implemented, released, and maintained through reviewed upstream intake plus explicit Scient divergence |
 | Historical predecessor | Synara-derived source | Retired private repository; evidence only, no new-work or release authority |
-| External-agent layer | Current T3-derived provider contracts and adapters | Implemented host machinery; external agents remain distinct from the planned Scient agent |
-| First-party agent | One owned Scient agent; refreshed native foundation still under evaluation between Pi, OpenCode, and any equivalently qualified candidate | ADR-0005 preserves the one-agent ownership boundary but does not select the refreshed baseline; Scient product/runtime not yet implemented |
-| Historical agent source | Standalone Scient-owned, OpenCode-derived `scient-agent` repository | Incumbent source evidence and governance history; not an automatic future implementation baseline |
+| External-agent layer | Current T3-derived provider contracts and adapters | Implemented host machinery; external agents keep independent state and updates |
+| First-party agent | Scient agent, derived from Oh My Pi | [ADR-0007](decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md) and [runtime guide](agent-runtime.md) |
 | Agent capability sources | Pi, OpenCode, Hermes, Codex, Goose, OpenHands SDK, Aider, and later qualified sources | Research, selective adaptation, or bounded-worker candidates; no worker selected |
 | Executor safety reference | Codex | Evaluation/reference |
 | Scientific runtime | Python via uv | Proposed |
@@ -115,13 +114,7 @@ freshness, rich chat diagrams/charts/math, interactive HTML, HTML-to-PDF,
 LaTeX builds, generated-document artifacts, MATLAB analysis, and selected
 scientific skills. Their repo-local implementation documentation is current
 behavior authority. They do not by themselves define the future canonical
-scientific project graph, manuscript model, memory, cloud mirror, or native
-Scient agent.
-
-The owned OpenCode-derived `scient-agent` repository remains historical
-incumbent source evidence for the planned native Scient agent. Its refreshed
-foundation still follows the separate Foundation Gate. The retired
-Synara-derived desktop is evidence and rollback history only.
+scientific project graph, manuscript model, memory or cloud mirror.
 
 Current desktop toolchain requirements live in its root instructions and
 tracked package metadata. Do not copy the retired Synara Node, pnpm, Electron,
@@ -311,44 +304,14 @@ Git should be available for transparent project history and power-user workflows
 
 The agent runtime is an execution layer, not the product kernel.
 
-The inherited scaffold already contains provider contracts, a provider service,
-session/event projections, and adapters for several coding agents. These are
-runtime candidates. Scient does not yet have its own agent gateway, scientific
-task contract, context receipt, run ledger, proposed-change lifecycle, or
-accepted write-back path.
+The [runtime guide](agent-runtime.md) points to the native agent and
+external provider integrations. The agent repository tracks inherited
+code and Scient's changes. Each external agent keeps its own identity.
 
-Current posture:
-
-- Build the first agent-enabled Scient workflow through the **Scient agent**,
-  the product's one owned first-party research agent, after a fresh
-  implementation-time foundation comparison.
-- Treat Scient as one agent product, codebase, runtime identity, configuration,
-  authority, release, and update responsibility. Do not model it as a thin
-  Scient shell over separately authoritative branded engines.
-- Keep inherited foundation core, directly adapted source, and Scient-owned
-  capabilities identifiable inside Scient's source where practical. This is a
-  maintenance and provenance boundary, not a product-identity boundary.
-- Preserve the inherited external-agent layer. External OpenCode remains a
-  distinct external agent with its own binary or endpoint, configuration,
-  credentials, sessions, and updates.
-- Pi and OpenCode are the current native-foundation finalists; neither is
-  selected for refreshed implementation.
-- Hermes is a leading research-worker and capability-source candidate;
-  OpenCode or Codex may be coding-worker candidates when they add distinct
-  value; Goose, OpenHands, Aider, and future sources remain focused references
-  or candidates.
-- A specialist worker is optional and bounded. Scient owns the task, selected
-  context, capabilities, final synthesis, provenance, proposal, review, and
-  recovery. Worker sessions and memories are non-canonical.
-- Over time, recurring essential capabilities should move into the native
-  Scient agent when integration improves quality, privacy, offline use,
-  reliability, coherence, or long-term ownership.
-- The detailed evidence and selection proof live in the
-  [2026-08-06 foundation investigation](../research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md).
-
-Scient should not commit to any agent's internal data model as the canonical project model.
-
-Agents should act through Scient-owned tools and permission policies, especially for high-impact scientific changes.
+Evaluate specialist workers separately. A worker should add a capability
+that warrants the cost of running and maintaining it. Scient owns the
+task, context, review, recovery and project record regardless of which
+runtime performs the work.
 
 ## Scientific Runtime
 
@@ -460,10 +423,10 @@ Completed historical experiments remain evidence, not the roadmap.
 |---|---|---|---|
 | Retired Synara-derived application | Standalone owned source, historical build and migration evidence | No current product work; archive/rollback evidence only | Gate 1 and Gate 1.5 reports and superseded ADR-0001 |
 | Current T3-derived application | Exact official ancestry, released desktop, current upstream-intake path, and multiple Scient-owned scientific feature seams | Long-term upstream cost, future scientific-project authority, cloud continuation, and platform-specific depth | Accepted ADR-0005, historical migration plan, current desktop source and operations docs |
-| Scient source foundation | Historical owned OpenCode build, Synara compatibility, project-root fidelity, transcript fidelity, and approval flow for a constrained action; current Pi/OpenCode/Hermes/Goose/OpenHands/Codex source investigation | Fresh native-foundation selection, Scient identity and packaging, owned capabilities, isolated state, durable task behavior, worker need, and justified inherited-core changes | [2026-08-06 foundation investigation](../research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md) and future Foundation Gate; no refreshed foundation selected |
-| External agents | Nine inherited adapters and external OpenCode settings/adapter paths are present in source | Per-agent live compatibility, subscription/auth behavior, project-task certification, and migration protection | [Scient and external agents implementation plan](../planning/scient-and-external-agents-implementation-plan.md) |
+| Scient agent | Oh My Pi selected and integrated | Isolation and continued compatibility across updates | [Runtime guide](agent-runtime.md) |
+| External agents | Separate provider integrations | Per-agent compatibility, sign-in and migration | [Desktop providers](https://github.com/ScientFactory/scient-desktop/blob/main/docs/user/providers.md) |
 | Scient project state and memory | Product responsibilities, high-level memory principles, approved non-Git recovery requirement, and trust boundary are documented | Memory scopes, canonical representation, conversation relationship, package seam, portability, recovery, cloud sync, and first real scientific object relationship | PRD, [Memory Architecture Discovery](../planning/memory-architecture-discovery.md), and future focused architecture work |
-| Scient-agent and Scient-app boundary | Scient-agent identity plus context, proposal, review, provenance, and permission responsibilities are documented | Actual contract, code placement, event mapping, isolated Scient-agent state, and accepted write-back path | ADR-0005 preserves the ADR-0001 agent boundary; linked implementation plans; `agent-runtime.md` remains a future home |
+| Scientific operations | [ADR-0004](decisions/ADR-0004-scient-operation-capability-and-provenance-boundary.md) defines the boundary | Verify context, provenance and recovery per workflow | [Product requirements](../product/PRD.md) |
 | Specialist workers and capability sources | Pi, OpenCode, Hermes, Goose, OpenHands, Codex, and Aider roles inspected at different depths | Whether any worker is needed, its bounded contract, distribution, safety, update path, and which capabilities should become native | 2026-08-06 foundation investigation; zero selected workers |
 | Cloud sync | Postgres, object storage, and local-first sync are proposed directions | Authority, offline behavior, conflicts, revocation, and recovery | Later roadmap and focused architecture work |
 
@@ -486,9 +449,8 @@ Postgres
 Supabase as initial cloud platform candidate
 object storage
 local-first sync under evaluation
-one owned Scient first-party agent; refreshed foundation unselected
+one first-party Scient agent based on Oh My Pi
 current T3-derived adapters for independently connected external agents
-Pi/OpenCode native-foundation finalists
 Hermes/OpenCode/Codex possible bounded workers
 Codex/Goose/OpenHands/Aider capability and architecture references
 Python via uv for scientific computation
@@ -497,10 +459,6 @@ ProseMirror/Tiptap-family editor
 CRDTs only for collaborative text
 Git for human-readable artifacts, not required sharing
 ```
-
-The external-agent line describes host delivery only. It does not select the
-native Scient agent foundation or make external-agent sessions canonical
-scientific state.
 
 Update this document when a technology role, foundation status, or validation
 state changes. The overall target stack remains proposed until the first

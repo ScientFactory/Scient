@@ -18,7 +18,7 @@ foundation decision](../architecture/decisions/ADR-0005-t3-derived-desktop-found
 govern conflicts.
 
 The `Scient` repository owns measurement meaning and policy. The website
-repository owns the first-party gateway, D1 schema, PostHog forwarding, and
+repository owns the first-party gateway, D1 schema and
 dashboard-management code. `scient-desktop` owns the desktop adapter,
 local consent and outbox state, instrumentation, and user-facing privacy
 controls. Each repository must use an independent branch, worktree, commit,
@@ -44,7 +44,14 @@ Scient should collect enough structured product evidence to understand
 activation, retention, feature value, reliability, provider experience, and
 scientific-workflow progress without collecting the research itself.
 
-The architecture is:
+The [gateway](https://github.com/ScientFactory/ScientFactory-website/blob/main/README.md#analytics-gateway)
+stopped forwarding usage events to PostHog on 2026-11-17. D1 is the sole
+analytics store. Erasure still covers earlier copies. References below
+to forwarding or PostHog dashboards describe the earlier proposal.
+See [Desktop Help](https://github.com/ScientFactory/scient-desktop/blob/main/docs/user/telemetry.md#storage-and-retention)
+for storage and retention.
+
+The proposed delivery path ends at the first-party store and its reports.
 
 ```text
 Scient feature seam
@@ -54,12 +61,10 @@ Scient feature seam
   -> https://events.scientfactory.com/v1/events
   -> strict versioned validation
   -> first-party Cloudflare D1 ledger
-  -> Essential/Product-class pseudonymous EU PostHog copy
   -> governed dashboards and alerts
 ```
 
-Diagnostic-class records stay in the central D1 ledger and its operator report,
-not in PostHog. The local outbox is only a delivery buffer, not the team's data store.
+The local outbox buffers delivery. The gateway stores the records.
 
 The desktop must not embed a PostHog SDK, project token, personal API key, or
 direct PostHog host. Renderer autocapture, session replay, DOM capture,

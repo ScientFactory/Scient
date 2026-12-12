@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Indexes Scient's accepted and serious proposed architecture decision records and the rules for using them.
 Doc type: Repo orientation
 
@@ -31,6 +31,7 @@ Current decisions:
   `.scient/` as the project-owned Scient state boundary, documents the
   implemented Sources store, and keeps Zotero behind a local read-only
   adapter. It remains Proposed pending explicit architecture acceptance.
+- [ADR-0007](ADR-0007-oh-my-pi-scient-agent-foundation.md) - selects Oh My Pi for the Scient agent and keeps external OMP independent.
 
 Superseded decisions:
 

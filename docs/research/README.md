@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-29
+Last updated: 2026-12-12
 Purpose: Maps where Scient external research, source evaluations, and spike reports live.
 Doc type: Repo orientation
 
@@ -27,7 +27,4 @@ Generated audit evidence:
   completed historical disposition ledger rather than this machine-generated
   file.
 
-Current high-impact source synthesis includes the
-[Scient-agent foundation and capability strategy investigation](source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md),
-which preserves the unselected Pi/OpenCode foundation comparison, other agent
-source roles, specialist-worker options, and implementation-time proof gate.
+The [August agent comparison](source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md) is historical. See [ADR-0007](../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md) for the foundation decision.

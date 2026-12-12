@@ -55,7 +55,7 @@ Start here:
 - [First vertical-slice implementation plan](planning/first-scient-vertical-slice-implementation-plan.md) -
   superseded Synara-specific plan preserved for historical reasoning and
   completed project-initiation evidence.
-- [Scient and external agents implementation plan](planning/scient-and-external-agents-implementation-plan.md) - earlier proposal for the native agent and external-agent independence. See [product identity](product/scient-product-identity.md) for the accepted direction.
+- [Scient and external agents implementation plan](planning/scient-and-external-agents-implementation-plan.md) - historical proposal. See [ADR-0007](architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md) for the accepted direction.
 - [Scient-agent foundation and capability investigation](research/source-evaluations/scient-agent-foundation-and-capability-strategy-2026-08-06.md) - August 2026 comparison of Pi and OpenCode and the options considered.
 - [PapiLab-to-Scient rename execution record](planning/papilab-to-scient-rename-execution-plan.md) - historical migration, compatibility, rollback, and deferred-public-cutover record.
 - [LitRev-to-PapiLab rename execution plan](planning/litrev-to-papilab-rename-execution-plan.md) - historical intermediate identity migration, verification, and rollback record.

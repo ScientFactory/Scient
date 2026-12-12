@@ -3,9 +3,11 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-08-02
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Selects the T3-derived foundation for Scient Desktop while preserving Scient ownership, scientific authority, user continuity, and the independent Scient agent boundary; records the completed repository cutover and predecessor retirement.
 Doc type: Architecture decision
+
+For the subsequent agent source decision, see [ADR-0007](ADR-0007-oh-my-pi-scient-agent-foundation.md).
 
 ## Document Rules
 

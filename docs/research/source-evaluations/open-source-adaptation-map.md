@@ -3,9 +3,14 @@
 Status: Proposed
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Maps which open-source systems Scient should study, prototype, adapt, or integrate, and which product boundaries Scient must keep owned.
 Doc type: Research evidence
+
+**Agent foundation update, 2026-09-22.** [ADR-0007](../../architecture/decisions/ADR-0007-oh-my-pi-scient-agent-foundation.md)
+selects Oh My Pi. The Pi and OpenCode rankings and selection steps below
+are preserved as earlier research. Use the [runtime guide](../../architecture/agent-runtime.md)
+for current integrations.
 
 ## Document Rules
 

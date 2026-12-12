@@ -3,9 +3,11 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-07-18
-Last updated: 2026-08-09
+Last updated: 2026-12-12
 Purpose: Records ScientFactory's decision to own standalone desktop and agent repositories while treating original projects as read-only, selectively reviewed sources.
 Doc type: Architecture decision
+
+For the subsequent agent source decision, see [ADR-0007](ADR-0007-oh-my-pi-scient-agent-foundation.md).
 
 ## Context
 
