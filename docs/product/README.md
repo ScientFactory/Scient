@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-07-18
+Last updated: 2026-12-12
 Purpose: Defines where Scient product documentation lives.
 Doc type: Repo orientation
 
@@ -11,7 +11,8 @@ Product truth belongs here.
 
 Current documents:
 
-- `PRD.md` - canonical product requirements and direction.
+- [PRD v2](PRD.md) - accepted product requirements and direction.
+- [PRD v1](PRD-v1.md) - superseded requirements preserved for reference.
 - `scient-capability-map.md` - compact cross-product map from stable Scient
   capability families to current implementation, Help, architecture, roadmap,
   and dependency owners; detailed behavior remains in the nearest repository.

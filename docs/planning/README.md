@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Defines where Scient planning documents live and how they relate to product truth, architecture, design, quality, and research documents.
 Doc type: Repo orientation
 
@@ -59,7 +59,7 @@ Current planning docs:
 - `first-scient-vertical-slice-implementation-plan.md` - superseded
   Synara-specific source-tracing and implementation plan, preserved for its
   reasoning and completed project-initiation evidence.
-- `scient-and-external-agents-implementation-plan.md` - proposed end-to-end plan for selecting a refreshed native foundation, building one owned Scient agent, using bounded specialist workers when justified, internalizing essential capabilities over time, and preserving external agents independently.
+- `scient-and-external-agents-implementation-plan.md` - earlier proposal for the native agent. See [product identity](../product/scient-product-identity.md) for the accepted direction.
 - `t3-foundation-migration-plan.md` - historical destination, capability
   dispositions, proof gates, cutover, and documentation-transition record for
   replacing the Synara-derived desktop with the current ancestry-preserving
@@ -73,7 +73,9 @@ Current planning docs:
   selection, maintenance, recovery, composer actions, and Settings clarity.
 - `open-source-adaptation-build-strategy.md` - active evergreen ownership,
   fork/adapter, upstream-update, capability-internalization, and divergence
-  strategy across T3, Synara, the still-open Scient-agent foundation, and other
-  sources.
+  strategy across T3, Synara and other sources at the time of the proposal.
+- The [Desktop comparison](prd-vs-desktop-review-2026-11-22.md) and
+  [review synthesis](prd-candidate-review-synthesis-2026-11-22.md) record the
+  November 2026 review behind [PRD v2](../product/PRD.md).
 - `product-planning.md` - draft product planning after PRD acceptance, including candidate features, open product questions, and cross-document handoffs.
 - `repository-scope-and-company-memory.md` - proposed boundary between this Scient product repository and a future connected company memory.
