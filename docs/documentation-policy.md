@@ -3,13 +3,13 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-07-27
+Last updated: 2026-12-12
 Purpose: Defines how Scient documentation should be created, classified, updated, and trusted.
 Doc type: Documentation policy
 
 ## Required Metadata
 
-Every durable Markdown document must place this metadata block immediately after the H1 title:
+Every durable Markdown document in this repository must place this metadata block immediately after the H1 title:
 
 ```md
 Status: ...
@@ -130,9 +130,8 @@ repositories:
   architecture records, development guidance, runbooks, and T3 divergence;
 - the website owns Docs rendering, navigation, search, deployment, and the
   exact source/version it publishes; and
-- `scient-agent` joins this model only when native Scient-agent implementation
-  begins. Its current inherited starting repository is outside the present
-  documentation migration.
+- `scient-agent` owns the native agent's implementation, development guidance,
+  isolation, releases and alignment with Oh My Pi.
 
 Repositories remain independent. A cross-repository consequence uses a
 separate, explicitly ordered dependent pull request; matching branch names do
@@ -174,29 +173,20 @@ the real current path.
 
 ## Knowledge Selection Rules
 
-Create durable documentation when it will provide future context: an important decision and its reasoning, a durable principle or constraint, an owned interface or process, source-backed research, a hard-won lesson, a repeated explanation, or knowledge at real risk of disappearing.
+Preserve decisions and their reasoning, interfaces, evidence and hard-won
+lessons that someone will need again. Update the same owner as a feature
+evolves. Add a document when it answers a lasting question that has no
+suitable home. Name its owner, status, evidence and update trigger, then
+link it from the relevant index.
 
-Do not preserve every meeting, chat, transcript, task trace, or generated summary by default. Treat those as inputs. Promote only the parts that have a durable owner, purpose, evidence boundary, and correct home.
+The merged PR records implementation. Keep temporary checklists, handoffs,
+transcripts and work in progress in the issue or outside the worktree.
+Extract only what future readers will need.
 
-Documentation volume is not a quality measure. Prefer a small coherent knowledge system over a large archive that obscures authority.
-
-Update an existing durable owner before creating a new file. Feature work often
-lands in slices; later slices update the same capability, Help, or architecture
-owner when its truth changes rather than creating one document per pull
-request, milestone, component, or implementation phase.
-
-Create a new durable document only when the knowledge remains useful after the
-pull request, no existing owner can hold it coherently, it answers a distinct
-durable question, its repository/status/evidence/update trigger are clear, and
-the appropriate index can route to it. Ordinary feature scratch, transcripts,
-session handoffs, temporary checklists, and active progress belong outside the
-worktree or in the owning GitHub work item. The merged pull request is the
-implementation record.
-
-An ordinary bounded change should normally update zero to two primary owners.
-More may be correct for privacy, architecture, retirement, upstream, or broad
-program changes, but should trigger an ownership review rather than automatic
-fan-out or omission.
+When writing guidance, give an experienced contributor the goal, local
+knowledge, constraints and evidence needed to judge success. Prescribe a
+method when the choice itself matters to correctness or implements a
+deliberate policy. Explain why so readers can tell where the rule applies.
 
 ## Evidence Rules
 
@@ -250,25 +240,10 @@ Planning notes, research evidence, and implementation candidates are not canonic
 
 ## Document Rules Sections
 
-Canonical source-of-truth documents should include a short `Document Rules` section near the top when their authority boundary could be confused.
-
-Keep `Document Rules` concise. It should clarify how to use the document, not repeat the full documentation policy.
-
-A `Document Rules` section should usually include:
-
-- what the document owns
-- what the document must not own
-- which document owns related detail
-
-If the document is expected to change as work progresses, include a short `### Update Policy` subsection under `Document Rules`.
-
-An `Update Policy` should define:
-
-- when the document must be updated
-- what status or evidence must be kept current
-- what kinds of changes require updates to this document
-
-Do not add boilerplate `Document Rules` sections to small indexes, placeholders, or templates unless the boundary needs clarification.
+Where ownership could be confusing, use a short `Document Rules` section to
+say what this document owns and link to related owners. For changing
+material, explain under `Update Policy` which decisions or evidence would
+require a revision. Omit boilerplate when the boundary is already clear.
 
 ## Conflict Rules
 
