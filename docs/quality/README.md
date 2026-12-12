@@ -3,24 +3,15 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-07-22
-Purpose: Defines where Scient quality, testing, and engineering-standard documentation lives.
+Last updated: 2026-12-12
+Purpose: Points contributors to the reasoning behind engineering and testing decisions.
 Doc type: Repo orientation
 
-Use this folder for quality principles and testing philosophy. Verification strategy belongs here when it is discussed and accepted; execution commands and CI operations belong later under `docs/development/` or `docs/operations/`.
+- [Code quality principles](code-quality-principles.md) cover how to
+  protect research work while keeping the implementation maintainable.
+- [Testing philosophy](testing-philosophy.md) explains how to choose evidence
+  that would expose a failure.
 
-Current files:
-
-- `testing-philosophy.md` - draft testing doctrine for Scient.
-- `code-quality-principles.md` - draft code quality doctrine for Scient.
-
-The active minimum contribution workflow that currently operationalizes a
-small subset of these doctrines lives in the [Team Contribution
-Protocol](../operations/team-contribution-protocol.md). Repository-specific
-commands and CI remain in the owning implementation repositories.
-
-Do not use this folder as:
-
-- implemented test plan
-- command reference
-- CI documentation
+Both guides are drafts. The [team contribution protocol](../operations/team-contribution-protocol.md)
+sets shared review expectations. Use the owning repository for commands,
+test conventions and required checks.

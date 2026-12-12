@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-12
 Purpose: Maps the Scient documentation structure and where each kind of information belongs.
 Doc type: Repo orientation
 
@@ -24,7 +24,7 @@ turn the sibling repositories into a monorepo.
 
 Start here:
 
-- [Collaborator onboarding](onboarding.md) - ordered project journey, repository tour, and contribution-area reading routes.
+- [Collaborator onboarding](onboarding.md) - a short introduction and starting points by task.
 - [Documentation policy](documentation-policy.md) - documentation rules, metadata, statuses, and placement policy.
 - [Scient documentation system and publishing](planning/scient-documentation-system-and-publishing.md) - accepted repository-family authority, public Docs direction, implementation sequence, completed corpus decisions, remaining review gates, and deferred choices; recurring rules are promoted into the documentation policy and repository-local guidance.
 - [Product requirements](product/PRD.md) - canonical product direction.
@@ -67,4 +67,4 @@ Start here:
 - [Research](research/README.md) - external source evaluations, spikes, visual references, and raw or synthesized research.
 - [Development](development/README.md) - implemented contributor setup and
   future code, command, testing, and configuration documentation.
-- [Operations](operations/README.md) - active maintenance procedures, beginning with upstream monitoring, review, and selective intake.
+- [Operations](operations/README.md) - shared contribution rules, release authority and upstream intake.
