@@ -3,7 +3,7 @@
 Status: Active
 Owner: Scient 001
 Created: 2026-07-11
-Last updated: 2026-08-13
+Last updated: 2026-12-12
 Purpose: Provides one temporary intake surface for unprocessed Scient ideas and a compact index of ideas routed to durable homes or completed with verified evidence.
 Doc type: Planning note
 
@@ -164,6 +164,22 @@ Questions to preserve:
 | Idea | Raised by | Date added | Context or source | Possible area |
 |---|---|---|---|---|
 | **In-app learning academy.** Add a Scient in-app "academy" that teaches users how to use the product through structured, hands-on courses, adapting the idea from Factory AI's "Factory Academy". The referenced design presents a full-page learning hub (reached from the account menu) with a left module-navigation sidebar and a card-grid catalog: courses are grouped into named tiers, each course card shows lesson count, estimated duration, and a difficulty pill, later modules stay visibly locked with an "Unlocks after passing …" prerequisite line, and completing a tier can earn a certification. Adapt the concept and the admired visual treatment to Scient's own scientific workflows, curriculum, brand, and accessibility needs — the reference is inspiration, not an approved design to copy, and Factory's product-specific curriculum, gamified quiz/certification mechanics, and exact layout remain open questions. | Yaacov | 2026-07-25 | Spoken idea explicitly modeled on Factory AI's "Factory Academy", with a supplied screenshot Yaacov called beautifully designed. A privacy-redacted visual reference is stored as **VR-019** in [dashboard-and-settings visual references](../research/visual-references/dashboard-and-settings/README.md#vr-019--factory-ai-factory-academy-learning-hub). | Product planning, onboarding and education UX, in-app learning surface, curriculum and content architecture, progression/certification model, design, and accessibility |
+
+### Evidence And Continuity
+
+| Idea | Raised by | Date added | Context or source | Possible area |
+|---|---|---|---|---|
+| **Return to the right passage.** Cite a supplement whose page number also exists in the main paper. Reuse the citation, edit one claim, then replace the supplement. Can a reader open the right passage and tell which claims need another check? | Not recorded | 2026-12-12 | Multiple PDFs attached to one source | Evidence and citations |
+| **Resume a decision.** Compare two papers, record a decision, its evidence and an open question in an existing document. Can a fresh conversation find and continue that work? Repeat after correcting the decision. | Not recorded | 2026-12-12 | Continuing work across conversations | Project continuity |
+
+### Documents And Conversations
+
+| Idea | Raised by | Date added | Context or source | Possible area |
+|---|---|---|---|---|
+| **Run a Markdown code block.** Can a reader run supported blocks in the project environment and see the result alongside the code? | Yaacov | 2026-09-04 | Markdown preview | Compute |
+| **Import long conversations.** Can an interrupted import resume without duplicating messages or blocking other work? | Yaacov | 2026-09-28 | Large conversation archives | Import |
+| **Export through a chosen message.** Check what happens to plans or other items edited after the cutoff so later content stays private. | Yaacov | 2026-09-28 | Sharing a conversation excerpt | Export |
+| **Reuse a Markdown template.** Try starting a lab note from a personal template. | Yaacov | 2026-10-09 | Document creation | Writing |
 
 ## Routed And Completed Idea Index
 

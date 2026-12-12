@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-08-10
-Last updated: 2026-08-20
+Last updated: 2026-12-12
 Purpose: Captures observed problems in the current T3-derived Scient desktop app that need a bounded diagnosis or fix but are not being implemented immediately.
 Doc type: Planning note
 
@@ -189,3 +189,20 @@ Fix identifiers in this file are scoped to the current T3-derived app.
 - **Related task, issue, or PR:** None yet. Follow-on to the prior RTL
   arrow-direction fix, which covered message text but not inline code.
 - **Approved for implementation:** No — logged as intake.
+
+### DF-047 — Opening A Markdown Source Editor Moves The Text Below It
+
+- **Date added:** 2026-12-12. Originally reported 2026-09-19 and clarified
+  on 2026-10-03.
+- **Status:** Earlier observation. Recheck in the current app before changing it.
+- **Observed behavior:** Opening a formula, Mermaid, Vega-Lite or Plotly source
+  editor inserted the box into the document flow. Readers lost their place.
+- **Expected behavior:** Float the editor beside its object. Only a content
+  change should reflow the page. Keep ordinary code blocks and table cells in place.
+- **Investigation:** Check the formula node and rich fence editors. Investigate
+  any source damage separately.
+- **Validation needed:** In narrow, wide, split and right-to-left views, open
+  and dismiss each editor without changing it. Verify the object and following
+  text stay put, focus returns and the saved file is byte-identical. Check undo
+  after an actual edit.
+- **Approved for implementation:** Yes, after the document integrity fixes.
