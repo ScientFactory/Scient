@@ -3,13 +3,15 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-08-28
+Last updated: 2026-12-24
 Purpose: Indexes dated reports from technical or product spikes.
 Doc type: Research index
 
 Use this folder for short reports after a focused investigation or prototype.
 
 Current files:
+
+- [Local agent evaluation pilot](https://github.com/ScientFactory/scient-evals/blob/main/reports/local-agent-evaluation-2026-12-24.md) covers Windows trials, measured context and limits of the synthetic tool test in the private scient-evals repository.
 
 - `documentation-system-maintainability-and-reading-route-audit-2026-08-28.md` -
   question-based contributor and agent route tests, representative update

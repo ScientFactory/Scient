@@ -3,7 +3,7 @@
 Status: Draft
 Owner: Yaacov
 Created: 2026-07-12
-Last updated: 2026-07-17
+Last updated: 2026-12-24
 Purpose: Tracks the rollout priorities and unresolved commercial choices for how Scient users access and select models.
 Doc type: Planning note
 
@@ -46,7 +46,7 @@ This research belongs in `../research/source-evaluations/model-benchmark-map.md`
 
 ### Phase 2: Scient-Owned Evaluation
 
-Later, after Scient has concrete workflows and representative fixtures, build a replayable internal evaluation suite. It must test real Scient work and is required before final production role labels or automatic routing. The methodology will belong in `../quality/model-evaluation-methodology.md` when that later phase starts.
+The [draft evaluation method](https://github.com/ScientFactory/scient-evals/blob/main/docs/model-evaluation-methodology.md) and a synthetic pilot live in the private scient-evals repository. Extend the pilot with representative workflows and real Scient tools before assigning production roles or enabling automatic routing.
 
 ## Priority 2: Recommendations And Automatic Routing
 

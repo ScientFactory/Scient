@@ -3,7 +3,7 @@
 Status: Active
 Owner: Scient 001
 Created: 2026-06-27
-Last updated: 2026-12-12
+Last updated: 2026-12-24
 Purpose: Maps evaluations of external sources and tools that may inform Scient product and architecture decisions.
 Doc type: Repo orientation
 
@@ -16,6 +16,7 @@ Current files:
   limits, security boundaries, competing engine roles, and proof gates before
   adoption.
 - `competitive-landscape.md` - current direct competitors, substitute workflows, specialized alternatives, and integration candidates.
+- [Local model inventories and capability profiles](https://github.com/ScientFactory/scient-evals/tree/main/models) live in the private scient-evals repository.
 - `model-benchmark-map.md` - external benchmark coverage, meaning, limitations, and relevance across the candidate model portfolio.
 - `model-portfolio-and-provider-routing.md` - current candidate model portfolio, distinct model roles, and the evidence needed before selection.
 - `open-source-adaptation-map.md` - cross-source synthesis of open-source systems Scient should study, prototype, adapt, or avoid.

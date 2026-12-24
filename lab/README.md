@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-07-08
-Last updated: 2026-07-18
+Last updated: 2026-12-24
 Purpose: Defines the experimental lab area for early Scient source forks, adapters, and integration spikes.
 Doc type: Repo orientation
 
@@ -25,6 +25,10 @@ architecture.
 - `notes/` holds lab inspection notes and temporary decisions.
 - `scripts/` holds repeatable lab-level verification that coordinates more than
   one owned source repository without making either engine canonical.
+
+## Local model trials
+
+The private [scient-evals repository](https://github.com/ScientFactory/scient-evals/) owns the local model evaluation runner, synthetic projects and results. Follow the [runner guide](https://github.com/ScientFactory/scient-evals/tree/main/runners/scient-agent) to reproduce the pilot.
 
 ## Current Inspection Notes
 

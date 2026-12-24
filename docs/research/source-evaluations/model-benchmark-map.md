@@ -3,7 +3,7 @@
 Status: Draft
 Owner: Yaacov
 Created: 2026-07-12
-Last updated: 2026-07-18
+Last updated: 2026-12-24
 Purpose: Maps what external model benchmarks measure, how trustworthy they are, and how much weight Scient should give them.
 Doc type: Research evidence
 
@@ -13,7 +13,7 @@ This document owns external benchmark research across the candidate portfolio.
 It does not approve models, treat an agent-and-scaffold score as a raw model
 score, or define Scient's internal evaluation methodology.
 
-Portfolio decisions live in `model-portfolio-and-provider-routing.md`. The later Scient-owned methodology will live in `../../quality/model-evaluation-methodology.md` when representative workflows and fixtures exist.
+Portfolio decisions live in `model-portfolio-and-provider-routing.md`. The [draft evaluation method](https://github.com/ScientFactory/scient-evals/blob/main/docs/model-evaluation-methodology.md) lives in the private scient-evals repository.
 The selected scientific-agent benchmark sequence and its relationship to rich
 validation projects and capability fixtures live in
 `scientific-project-fixture-selection.md`.
