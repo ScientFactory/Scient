@@ -3,7 +3,7 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-12-12
+Last updated: 2026-12-29
 Purpose: Defines Scient's product direction, core capabilities, user experience principles, and product constraints.
 Doc type: Product truth
 
@@ -18,6 +18,10 @@ On 2026-12-12 Yaacov amended the [scope](#deferred-scope-and-non-goals)
 and [permission default](#researcher-ownership-and-control). Full access
 remains the initial default, superseding the bounded default in decision
 D1 of the November synthesis.
+
+On 2026-12-29 Yaacov clarified [who Scient serves](#target-users). This
+amendment leaves the permission default and dated release assessments
+unchanged.
 
 ## Document Rules
 
@@ -58,9 +62,9 @@ not. Surface statuses in this document are dated claims, not aspirations.
 ## Chosen Forward Product Identity
 
 ScientFactory is the company identity. **Scient** is the public name for
-both the scientific workspace application and its native first-party
-research agent. OpenCode, Codex, Claude, Droid, and other independently
-connected products are **external agents**.
+both the workspace application and its native first-party agent. OpenCode,
+Codex, Claude, Droid, and other independently connected products are
+**external agents**.
 
 The native Scient agent (**Scient Agent**) is implemented and integrated in
 the app: an owned first-party agent with its own executable, state,
@@ -86,54 +90,60 @@ PRD.
 
 ## Product Overview
 
-Scient is a local-first scientific workspace where researchers,
-collaborators, and AI agents run an entire research project together, from
-early project formation through publication-ready outputs. Each project
-brings research materials, sources, data, analysis work, writing,
-citations, decisions, memory, collaboration, and outputs into one durable
-workspace.
+Scient is a local-first, general-purpose agentic workspace. People can
+work directly, ask agents to work for them, and move between the two.
+They can start with a question, a file, a repository, or a project. A
+quick task should be easy to finish in a conversation with no project.
 
-The **Scient agent** is the native first-party research agent and a real
-project worker inside the workspace. The product also preserves supported
-external agents as separate choices, including external OpenCode. Chat is
-a primary way researchers work with Scient or a selected external agent:
-asking questions, planning, delegating tasks, discussing project context,
-and turning conversation into durable project changes. Chat should be
-project-native and connected to the workspace, while the project record,
-evidence, files, data, draft, artifacts, and review surfaces remain the
-product center.
-
-The goal of Scient is to make scientific work faster without making it
-opaque. Researchers should be able to work manually, delegate safely,
-collaborate, preserve project history, and keep ownership of the work.
+Chat is a primary way to ask questions, plan, and delegate work to the
+native **Scient agent** or a supported external agent, including
+OpenCode. People choose what the agent can use, see what it did, and
+continue the work themselves. In a project, conversations, files,
+decisions, and results should stay connected so people can pick up
+where they left off.
 
 ## Target Users
 
-Scient is built for people doing scientific and scholarly research: PhD
-students, postdocs, clinician-researchers, academic researchers, research
-assistants, independent collaborators, research teams, laboratories, and
-institutional research communities that need one durable workspace for a
-project from early formation through publication-ready outputs.
+Anyone can use Scient for personal or professional work. A developer can
+build and maintain software, a lawyer can compare drafts of an agreement,
+and a designer can review feedback on a prototype. Each of these is a
+reason to choose Scient in its own right.
 
-Research-code work is part of that audience's work, not a separate
-audience: many projects include scripts, notebooks, repositories, and
-computational environments, and Scient supports them as core project
-work. Developer-platform tools (pull requests and issues, device
-emulators, computer use) are optional extensions for projects that need
-them. They stay out of the way of researchers who do not, and they do not
-redefine the product's audience or its default workspace.
+Scient should offer particular depth in three kinds of work.
 
-Scientific work is multilingual and done by people with different
-abilities. Scient's surfaces must meet a stated accessibility baseline,
-and scientific content in any language and writing direction — including
-right-to-left and mixed-direction text — is a first-class case, not a
-translation afterthought.
+- **Scientific and scholarly research.** Support the whole project, from
+  the first question through publication. PhD students, postdocs,
+  clinician-researchers, academic researchers, research assistants, and
+  independent scholars should be able to work alone or with a team,
+  laboratory, or institution. They should be able to trace a claim to
+  its evidence and a figure to the data, code, and analysis behind it.
+- **Academic work and study.** People should be able to prepare a grant
+  proposal, teach a course, or learn a subject. Students should be able
+  to work through a difficult idea, revisit the relevant moment in a
+  lecture, and return to practice it later. Learning is a goal in itself.
+- **Everyday personal assistance.** Someone planning a family visit
+  should be able to check a personal calendar and draft a reply with
+  little setup, even if they never create a project.
 
-Scient should organize work around the research project, not around one
-fixed user type. Role-specific capabilities should be added when they
-strengthen the shared project workflow.
+The same person may switch tasks many times in a day. Let the task
+determine which tools are useful. A developer may rely on pull requests
+and a device emulator every day. Someone studying for an exam should
+be able to get started without configuring either. Keep the right
+account, files, permissions, and history with each task. People should
+be able to bring material across deliberately, such as using a research
+figure in a lecture.
+
+Scient's surfaces must meet a stated accessibility baseline. Content in
+any language and writing direction, including right-to-left and
+mixed-direction scientific text, is a first-class case.
 
 ## Product Principles
+
+Ownership, access, privacy, recovery, and review apply to everyone
+using Scient, including people working without a project. Where a
+researcher illustrates a shared principle, the same protection applies
+to other users. Research also requires specific guarantees about
+evidence, methods, and results.
 
 ### Project-Centered Research
 
@@ -151,25 +161,22 @@ project remains citeable and understandable without the owner's Library.
 The project record — not the Library — remains the center of project
 work, and the Library never silently becomes project truth.
 
-### Agentic-First, Workspace-Native, Researcher-Owned
+### Agentic-First, Workspace-Native, User-Owned
 
-Scient is agentic-first and workspace-native. Researchers should be able
-to work conversationally with Scient or a selected external agent,
-delegate from project objects, and continue the same work through
-high-quality manual surfaces. Agents do real project work inside the
-project context: sources, evidence, files, code, analyses, figures,
-drafts, citations, scientific methods, and artifacts. Within the
-permissions the researcher grants, agents should be able to access
-project materials, run tasks end to end, and inspect the results.
+People should be able to delegate a task from a conversation or directly
+from the work in front of them. Within the permissions a person grants,
+agents should be able to use the relevant materials, run tasks end to
+end, and inspect the results. In a research project this includes
+sources, evidence, files, code, analyses, figures, drafts, citations,
+scientific methods, and artifacts.
 
-Agentic-first does not mean chat-only or agent-only. Important work must
-remain inspectable, editable, correctable, and recoverable through
-high-quality product surfaces. Manual interaction is a reliability
-requirement: it lets researchers understand, verify, continue, and own
-the work agents help produce.
+Manual work is a core requirement. People must be able to inspect, edit,
+correct, and recover important work themselves, including work an agent
+started.
 
-Agent work must not happen invisibly. Every consequential analysis an
-agent runs, file it changes, and record it creates must leave a record in
+Agent activity must be visible in the thread, including for tasks
+without a project. In a project, every consequential analysis an agent
+runs, file it changes, and record it creates must leave a record in
 project-visible history — what ran, where, on which inputs, with what
 outcome, and whether the output it saw was truncated — never only in an
 agent-private store the product cannot show. Ordinary shell commands
@@ -273,11 +280,10 @@ model at the center.
 Researchers should be able to bring work in and send work out through
 reference managers, citation formats, scholarly databases, document
 formats, data files, code environments, publishing systems, repositories,
-cloud drives, and open-science platforms. General-purpose services
-researchers already use (mail, calendars, drives, messaging, issue
-trackers) may also connect as adjacent integrations. External
-integrations of either kind should extend the project workspace without
-defining its core shape or fragmenting the project record.
+cloud drives, and open-science platforms. Mail, calendars, messaging,
+drives, and issue trackers can support a project or be where a task
+begins and ends. When used in research, integrations should keep the
+project record connected.
 
 External tools should act as adapters, engines, projections, import
 sources, export targets, or continuation paths. They should not become
@@ -323,16 +329,16 @@ files: multiple repositories inside it, and additional tracked folders
 outside it, belong to the same project record. Project paths are
 per-machine; the portable project identity travels with the folder.
 
-Work may also begin without a project — a scratch conversation in a
-per-machine scratch folder. Scratch work carries no checkpoints or turn
-diffs unless the scratch folder is set up as a project, and the product
-must say which applies; turning scratch work into a project later must
-preserve what exists.
+People should be able to start and finish work without a project.
+A scratch conversation uses a per-machine scratch folder. Scratch work
+carries no checkpoints or turn diffs unless the scratch folder is set
+up as a project. Scient must explain which protections apply and preserve
+the work if the person later turns it into a project.
 
-Working vocabulary: a **thread** is one conversation and its continuing
-work history inside a project (or in scratch). Threads are how work is
-delegated and reviewed; the project is what the work belongs to. A
-**run** is one bounded piece of agent or compute execution inside a
+A **thread** is one conversation and its continuing work history, either
+in a project or in scratch. People delegate and review work in threads.
+The project holds the continuing record for work done there. A **run**
+is one bounded piece of agent or compute execution inside a
 thread or session. A **checkpoint** is a recovery point for project
 files; **rewind** restores one. Product names for screen captures or
 other features must not reuse these words for something else.
@@ -451,9 +457,9 @@ documents, notebooks, and disconnected files.
 
 ## Core Project Workspace Requirements
 
-A Scient project should behave as one durable scientific workspace, not
-as a collection of disconnected files, chats, notebooks, references, and
-exported documents.
+A Scient project should keep related work together, whether it spans a
+codebase, course materials, client files, or a scientific study. The
+research requirements below apply where the work calls for them.
 
 These requirements describe what the workspace must make possible across
 the project. They do not define database objects, app pages,
@@ -587,11 +593,15 @@ another agent without losing their history.
 
 ## Core Product Surfaces
 
-Scient should have a recognizable product shape. These are the main
-product surfaces a researcher should be able to recognize in Scient, even
-if the final UI combines, splits, or rearranges them. They are product
-surfaces, not mandatory routes, tabs, database tables, or implementation
-boundaries.
+People should be able to find the tools they need for the task at hand.
+The surface names below describe responsibilities and leave the layout,
+data model, and implementation open.
+
+The inventory below reflects the earlier focus on research. It groups
+voice and scheduling with research code, describes developer tools as
+optional, and lists the order of services in Discover as a gap. Revisit
+those judgments against the [broader audience](#target-users) before
+using them to decide defaults or priorities.
 
 Status is as of 2026-11-22 (scient-desktop `origin/main` `c7bbc046`),
 judged against each row's own responsibility text: **Shipped** = usable
@@ -717,8 +727,16 @@ These journeys are not roadmap phases or implementation slices. They
 describe the core flows Scient must make coherent across product
 surfaces.
 
+- Finish a personal request in a conversation without a project. If the
+  request is to draft a reply, leave it ready for the person to send.
+- Open an existing repository, fix a failing test with an agent, and
+  review the change and test result together.
+- Study a lecture, check an explanation against the relevant slide, and
+  resume practice later.
+- Switch from a client document to a personal task and back. Resume the
+  right draft without bringing client material into the personal task.
 - Start a project from a question, files, sources, dataset, protocol, or
-  draft — or start scratch and turn it into a project.
+  draft, or turn scratch work into a project.
 - Use Scient or external-agent chat to ask questions, plan work, delegate
   tasks, and create reviewable project changes.
 - Import sources, preserve source identity, retrieve entitled PDFs, and
@@ -1057,7 +1075,7 @@ receipts.
 
 ## Agent Delegation, Review, And Safe Automation
 
-The Scient agent is the product's first-party research agent and the
+The Scient agent is the product's native first-party agent and the
 default agent in the app. External agents such as OMP, OpenCode, Codex,
 Claude, Droid, and other supported products remain separate user choices;
 selecting or updating Scient must not silently replace, redirect, or
@@ -1066,8 +1084,9 @@ sessions of an external agent. Scient and every supported external agent
 must be able to coexist as distinct products regardless of shared source
 or protocol ancestry.
 
-Scient and supported external agents should perform bounded project work
-inside the same project workspace researchers use. They should be able to
+Scient and supported external agents should work within the scope of the
+task, whether it starts in a conversation or a project. In a research
+project they should work alongside researchers in the same workspace and
 organize sources, extract evidence, write and edit files, revise drafts,
 write and run code, run permitted local tools, create analyses and
 figures, update citations, identify gaps, prepare artifacts, and assist
@@ -1324,18 +1343,19 @@ documentation:
   and what stays local must stay that legible as cloud scope grows.
 - **Secrets.** Sign-in values, keys, and passwords never enter agent
   transcripts or prompts. Every delivery — to an agent, a local
-  connector, or another of the researcher's computers — is visible,
+  connector, or another of the user's computers — is visible,
   scoped, and revocable, and broad defaults (an account allowed to every
   agent, sign-ins copied to every connected computer) are explicit
   choices, not silent ones.
-- **Outbound data flows.** Network behavior beyond the researcher's
+- **Outbound data flows.** Network behavior beyond the user's
   chosen providers — editorial-notice checks, cover/metadata lookups,
   connector traffic, relay transport, update checks — must be named,
   bounded, and switchable off in the product.
 - **Product telemetry.** What usage data is collected, where it is
   stored, and how to turn it off must be stated in the product, with an
   in-app off switch for individual users and institutional policy able
-  to force it off. Content of research work is never telemetry.
+  to force it off. The content of people's work, inside or outside a
+  project, must never be collected as telemetry.
 - **Sensitive and restricted data.** Until supported data classes are
   decided, the product offers an interim contract for researchers under
   data-use agreements, ethics approvals, or clinical rules: the
@@ -1388,39 +1408,45 @@ Non-goals, not deferrals:
 - A Scient-run journal, preprint server, or peer-review marketplace.
   Scient supplies verifiable outputs to every publisher and repository
   and competes with none.
-- Training models on researchers' project material, or pooling it into a
-  shared cloud knowledge base. Unpublished work stays in the custody of
-  the researcher or the group they authorize.
+- Training models on people's material, inside or outside a project, or
+  pooling it into a shared cloud knowledge base. People retain custody
+  of their work, including unpublished research, and choose whom to
+  authorize.
 - Automated misconduct scores for papers, people, or labs. Scient can
   assemble evidence for a fair inquiry; it does not rank integrity.
 
-Scient should protect its center: the durable research project itself.
-Adjacent tools should extend that workspace, not pull sources, evidence,
-data, analysis, writing, memory, or collaboration back into disconnected
-systems.
+For research, the project remains the durable record. External tools
+should keep sources, evidence, data, analysis, writing, memory, and
+collaboration connected to it.
 
 ## Product Readiness Criteria
 
-Use these criteria to evaluate future product, design, architecture, and
-implementation decisions against this PRD:
+Use the relevant criteria below to evaluate product, design,
+architecture, and implementation decisions.
 
-- Scient's product center is clearly the durable research project, not
-  chat, a reference manager, a notebook, a manuscript editor, or an
-  external service.
+- A person can finish a small task without creating a project or
+  choosing a profession. They can also start in an existing folder or
+  repository and return to the right files, changes, and results.
+- A student can resume a lesson at the material they were studying.
+  Someone switching between personal and professional work can see which
+  account and context apply and keep unrelated material separate.
+- In research, the project connects the work from question to output,
+  even when it spans conversations, tools, and collaborators.
 - Important project work has an owning workspace area, visible state,
   provenance, and recovery path — in a plain folder without Git as well
   as in a repository.
 - Researchers can trace claims, citations, figures, tables, and outputs
   back to supporting sources, passages, data, analysis, and decisions
   where relevant — and can tell what was not checked.
-- Agent work is object-scoped, context-receipted, reviewable,
-  permissioned, attributable, and recoverable; nothing an agent runs or
-  writes is invisible to the product surfaces the researcher uses.
+- Agent work is scoped to the task and relevant objects. People can
+  inspect the context receipt, see every action and change, tell who
+  made it and under which permissions, review it, and recover project
+  work. For scratch work, the limits of recovery are clear.
 - Unknown, weak, stale, conflicting, imported, or agent-generated
   material remains visible instead of being silently normalized into
   false certainty — including results whose dependencies Scient cannot
   fully know.
-- Researchers can see and change their permission mode. Agents respect
+- People can see and change their permission mode. Agents respect
   it throughout the work, including after delegation or resumption.
 - External tools, formats, and services extend the Scient project
   without defining its core model or becoming its only source of truth.
@@ -1428,13 +1454,16 @@ implementation decisions against this PRD:
   hidden requirements for the first product shape; surface statuses and
   plans are not presented as shipped behavior.
 
-A readiness claim for a flagship workflow is backed by a dated,
-rerunnable qualification on a real project, kept with the claim. For the
-solo workflow, one researcher can work in a plain folder without Git:
-record a source extraction and its support review, rerun an analysis from
-its recorded inputs, change an input and see which outputs need review,
-check that known errors are caught, and recover after an interrupted
-agent edit. The researcher can use an agent to help check the work.
+Keep a dated, rerunnable check with each flagship readiness claim. For
+a task without a project, verify the intended outcome and which account
+and context were used. Qualify project workflows on real projects.
+
+For solo research, one researcher can work in a plain folder without
+Git. They can record a source extraction and its support review, rerun
+an analysis from its recorded inputs, change an input and see which
+outputs need review, check that known errors are caught, and recover
+after an interrupted agent edit. The researcher can use an agent to help
+check the work.
 
 When Scient offers shared review, qualify that feature separately: an
 invited reviewer can inspect the exact evidence and result version,

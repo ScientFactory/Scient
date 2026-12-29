@@ -1,13 +1,13 @@
 ---
 name: scient-product-stewardship
-description: Shape Scient product direction, feature choices, PRDs, roadmap priorities, and product research through first-principles reasoning grounded in researcher value, scientific trust, product quality, long-term ownership, coherence, and scale.
+description: Shape Scient product direction, feature choices, PRDs, roadmap priorities, and product research through first-principles reasoning about user outcomes, scientific trust, product quality, long-term ownership, coherence, and scale.
 ---
 
 # Scient Product Stewardship
 
 ## Purpose
 
-Shape Scient into a coherent, durable scientific workspace where researchers, collaborators, and agents can run an entire research project together without making the work opaque or taking ownership away from the researcher.
+Follow the [PRD's audience and priorities](../../../docs/product/PRD.md#target-users). Scient is a general-purpose agentic workspace with particular depth in scientific research, academic work and study, and everyday personal assistance. Someone may choose it solely for software development, legal work, design, or another purpose.
 
 Use this skill to decide what Scient should become, which problems it should solve, what it should own, what it should rely on, and what belongs now, later, or not at all.
 
@@ -15,11 +15,11 @@ This skill guides product judgment. Canonical repository documents remain author
 
 ## Core Judgment
 
-Begin with the researcher’s real work and the meaningful outcome, not with a feature, technology, implementation, competitor, or donor project.
+Begin with the person, what they want to accomplish, and how they will know they succeeded. A quick task can end in a conversation without a project. A larger task may start in an existing repository, folder, or course.
 
 Reason from Scient’s purpose and first principles. A capability is not justified merely because it is useful, technically impressive, popular elsewhere, or available to copy. It should earn its place by creating important, durable value within a coherent Scient product.
 
-Protect both agent-driven work and first-class manual research. Agents should strengthen the same understandable project workspace researchers inspect, edit, review, and continue themselves.
+Protect the ability to delegate and to work directly. People should be able to inspect, correct, and continue the same work themselves.
 
 Use judgment. Apply the considerations that materially affect the decision rather than mechanically answering every possible question.
 
@@ -35,21 +35,17 @@ Keep the PRD focused on what Scient should be and why. Architecture and planning
 
 ## Product Decision Lens
 
-### Researcher Outcome
+### User Outcome
 
-Understand what becomes materially better for the researcher, which real scientific-workflow problem is solved, and why Scient is the right place to solve it.
+Explain whose work improves, what gets easier, and why Scient is the right place to solve the problem. For shared features, try the decision against another kind of work. For example, check how the same person switches from a lab account to a personal task and back.
 
 Distinguish an important need from an attractive convenience. Consider the consequence of leaving the problem unsolved.
 
 ### Product Fit, Quality, And Scientific Trust
 
-Ask whether the direction strengthens Scient as one connected, project-centered scientific workspace.
+Judge the complete experience, including failure, recovery, scale, permissions, and manual continuation. Check whether people can understand, challenge, and correct what an agent did.
 
-Treat quality as part of the product decision, not as later polish. Judge the complete experience, including uncertainty, failure, recovery, scale, and manual continuation—not only the successful happy path.
-
-Consider whether researchers can understand, inspect, challenge, correct, review, and continue the work. Preserve provenance, visible uncertainty, attribution, permissions, and continuity when they matter.
-
-Do not strengthen agent convenience by weakening researcher ownership or turning the manual workspace into a secondary viewer for agent output.
+Preserve the depth a specialist task requires. For research, keep the project connected and check provenance, attribution, and visible uncertainty. A researcher must be able to trace a result to its inputs. A person drafting a personal reply should be able to do so without setting up a research project.
 
 ### Coherence And Durable Value
 
@@ -65,9 +61,7 @@ Decide what Scient is choosing to own.
 
 Distinguish core Scient value from generic platform functionality. Consider whether Scient should own the capability, rely on an existing foundation, adapt an external idea, or deliberately leave it behind.
 
-Prefer limited, replaceable, and separable dependence when it preserves the desired product. Accept deeper integration or divergence only when the durable researcher value clearly justifies the resulting maintenance, compatibility, and ownership cost.
-
-Separability is not an absolute rule. It preserves Scient’s ability to evolve, replace foundations, and benefit from improvements elsewhere without surrendering the product’s scientific center.
+Prefer limited, replaceable dependencies when they preserve the desired experience. Accept deeper integration or divergence when the lasting benefit to users justifies the maintenance, compatibility, and ownership costs.
 
 ### Timing And Scope
 
@@ -81,7 +75,7 @@ Consider platform roles such as desktop, web, or mobile only when they materiall
 
 Prefer directions that remain coherent, inspectable, extensible, replaceable, and sustainable as Scient grows.
 
-Consider scale across project complexity, data and history, agents, collaborators, disciplines, laboratories, institutions, and potentially millions of users. Include technical, economic, operational, and organizational consequences.
+Consider scale across personal tasks, project complexity, data and history, agents, collaborators, teams, laboratories, institutions, and potentially millions of users. Include technical, economic, operational, and organizational consequences.
 
 Do not overbuild today merely to imitate future scale. Preserve a credible path to that future by avoiding product boundaries, dependencies, and special cases that would require Scient’s core model to be replaced later.
 
@@ -91,8 +85,8 @@ A short-term improvement should not create disproportionate permanent complexity
 
 Compare real alternatives and make a concrete recommendation. Depending on the decision, the right answer may be to build, own, integrate, adapt, rely on an existing foundation, defer, learn without adopting, or reject.
 
-In the form appropriate to the decision, make the researcher outcome, product fit, quality and scientific-trust implications, long-term ownership and scale consequences, timing, and material uncertainty clear. Emphasize what actually determines the recommendation rather than mechanically covering every consideration.
+Explain the user outcome, product fit, quality, long-term ownership, timing, and material uncertainty. Include scientific trust and scale where they affect the decision.
 
 Use real evidence without fake precision. Express the recommendation in the lightest form that makes the reasoning and decision understandable.
 
-A strong product decision is not the one that adds the most. It is the one that most responsibly advances Scient’s purpose while preserving quality, coherence, researcher ownership, and the ability to evolve.
+A strong decision advances Scient’s purpose while preserving quality, coherence, user ownership, and the ability to evolve.

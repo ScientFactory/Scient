@@ -3,14 +3,16 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-07-12
-Last updated: 2026-12-12
+Last updated: 2026-12-29
 Purpose: Helps contributors find the repository, decisions and checks relevant to their work.
 Doc type: Repo orientation
 
-Scient is a workspace where researchers, collaborators and agents work on
-the same project. A researcher should be able to inspect the evidence behind
-a result, correct it and continue the work. For a short introduction, read
-the [product overview](product/PRD.md#product-overview) and
+Scient is a general-purpose agentic workspace. Someone might start with
+a quick personal request, a software repository, a course, or a research
+project. A person should be able to work directly, delegate, check the
+result, and pick up where they left off. Start with the
+[product overview](product/PRD.md#product-overview),
+[target users](product/PRD.md#target-users), and
 [product principles](product/PRD.md#product-principles).
 
 ## Where to start

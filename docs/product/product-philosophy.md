@@ -3,12 +3,15 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-12-12
+Last updated: 2026-12-29
 Purpose: Defines what Scient should help people accomplish and what they should retain control over.
 Doc type: Product truth
 
-Scient exists to expand what people can accomplish, making research and complex
-work easier, faster, and more reliable while preserving their freedom and ownership.
+Scient exists to expand what people can accomplish while preserving
+their freedom and ownership. Make everyday tasks and complex work
+easier, faster, and more reliable. Someone who uses Scient to run a
+research project or release software should find it just as natural to
+study for a course or plan a family visit.
 
 **Expand human capability.** Continually improve what people can accomplish
 with the time, knowledge, tools, and resources available to them.

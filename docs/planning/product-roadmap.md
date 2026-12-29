@@ -3,7 +3,7 @@
 Status: Active
 Owner: Yaacov
 Created: 2026-07-16
-Last updated: 2026-12-12
+Last updated: 2026-12-29
 Purpose: Defines the current sequence of coherent Scient product outcomes without turning technology experiments into the product roadmap.
 Doc type: Planning note
 
@@ -16,6 +16,32 @@ own documents.
 
 Update this roadmap when the active product slice changes, when evidence changes
 its order, or when a slice is accepted, deferred, or rejected.
+
+The scientific work below is the current focus within Scient's
+[broader purpose](../product/PRD.md#target-users). Test changes to
+shared features against other [product journeys](../product/PRD.md#primary-product-journeys)
+too, including study, development in an existing repository, and a
+personal request with no project.
+
+## PRD And Documentation Rewrite
+
+The redesign includes a full rewrite of the [PRD](../product/PRD.md)
+and the documentation across ScientFactory. Start both alongside the
+area reviews and the design of the whole app. The
+[earlier architecture review](scient-documentation-system-and-publishing.md#relationship-to-the-first-principles-architecture-review)
+provides background. The December audience clarification amends v2,
+which remains authoritative until Yaacov accepts a replacement.
+
+- Draft a separate PRD from the outcomes people need. Use the same
+  journeys to compare a fresh design with a restructuring of Scient and
+  T3. Account for every existing requirement and any gaps before seeking
+  Yaacov's approval to replace v2.
+- Redesign how people and agents find and maintain documentation. Rewrite
+  the guides with each area as its design settles. Check that a contributor
+  can trace a decision to the implementation and tests, and a user can
+  find instructions that match their release. Keep the existing
+  [documentation owners](../documentation-policy.md) until a change is
+  agreed.
 
 ## Now: Build Scientific Work On The Current Desktop Foundation
 
