@@ -3,7 +3,7 @@
 Status: Accepted
 Owner: Yaacov
 Created: 2026-07-17
-Last updated: 2026-12-12
+Last updated: 2026-12-29
 Purpose: Defines the accepted company, product, agent, and external-agent naming system for Scient.
 Doc type: Product truth
 
@@ -27,13 +27,15 @@ release.
 
 ## Decision
 
-Yaacov selected the following forward product identity on 2026-07-17:
+Yaacov chose these public names on 2026-07-17. The descriptions were
+updated on 2026-12-29 to reflect Scient's broader audience. The names
+remain unchanged.
 
 | Layer | Chosen public name | Meaning |
 |---|---|---|
 | Company and product umbrella | **ScientFactory** | The company, website owner, and future umbrella for Scient and possible later products |
-| Scientific workspace application | **Scient** | The local-first scientific workspace researchers open and use |
-| Native first-party research agent | **Scient** | The owned first-party agent that works inside the Scient app |
+| Workspace application | **Scient** | The local-first, general-purpose agentic workspace |
+| Native first-party agent | **Scient** | The owned first-party agent that works inside the Scient app |
 | Independently connected products | **External agents** | OMP, OpenCode, Codex, Claude, Droid, and other agents that retain their own identity and access paths |
 | Primary website | **scientfactory.com** | The company and product website; deployment cutover is separate execution work |
 
@@ -47,12 +49,16 @@ called “ScientApp” and “ScientAgent.” Context normally distinguishes the
 
 ## Product Positioning
 
-Working public descriptor:
+Describe Scient as a general-purpose agentic workspace. The
+[PRD](PRD.md#target-users) explains who it serves and where it should
+offer particular depth. A person can choose Scient for software
+development, study, or everyday assistance alone.
+
+For materials about scientific research, the working descriptor and
+positioning are still useful.
 
 > **Scient — Scientific Workspace**
-
-Working positioning:
-
+>
 > One workspace for the whole scientific project.
 
 These lines may evolve through brand and product-design work without changing
@@ -66,8 +72,8 @@ be confused.
 
 | Term | Meaning |
 |---|---|
-| **Scient app** / `ScientApp` | The scientific workspace application and product shell |
-| **Scient agent** / **Scient Agent** / `ScientAgent` | The native first-party research agent; capitalization and the compound code form may vary with context |
+| **Scient app** / `ScientApp` | The workspace application and product shell |
+| **Scient agent** / **Scient Agent** / `ScientAgent` | The native first-party agent. Capitalization and the compound code form may vary with context |
 | **Scient project** / `ScientProject` | A project owned by the Scient app and usable independently of any one agent runtime |
 | **External agent** / `ExternalAgent` | An independently identified agent product such as OpenCode, Codex, Claude, or Droid |
 | **External-agent connection** / `ExternalAgentConnection` | One configured installation, endpoint, account, or connection for an external agent |
@@ -80,11 +86,9 @@ forms are acceptable technical vocabulary, not additional public brands.
 
 ## Product And Agent Ownership Boundary
 
-The shared public name does not collapse the architecture:
-
-> The Scient app owns the scientific project and accepted state. The Scient
-> agent performs work within the authority the researcher grants and makes
-> its changes visible for review.
+The Scient app owns the workspace, the project where one exists, and
+accepted state. The Scient agent works within the authority the user
+grants and makes its changes visible for review.
 
 The Scient agent and every external agent may retain useful execution state,
 including sessions, transcripts, logs, caches, and native checkpoints. None of
@@ -181,7 +185,7 @@ After the verified rename:
   [`ScientFactory/scient-desktop`](https://github.com/ScientFactory/scient-desktop).
 - The native Scient agent is available through Desktop where a qualified
   release exists. The [PRD](PRD.md#outstanding-gaps-dated-2026-11-22) tracks
-  the dated implementation gaps for the scientific workspace.
+  the dated implementation gaps for the workspace.
 - The public website is deployed from `ScientFactory-website:main` to
   `scientfactory.com` through Cloudflare Pages.
 

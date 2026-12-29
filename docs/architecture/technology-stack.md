@@ -3,7 +3,7 @@
 Status: Proposed
 Owner: Yaacov
 Created: 2026-06-27
-Last updated: 2026-12-12
+Last updated: 2026-12-29
 Purpose: Records Scient's current technology stack direction and open implementation decisions.
 Doc type: Architecture direction
 
@@ -51,7 +51,12 @@ platform architecture.
 
 ## Product Constraints
 
-Scient is a local-first, cloud-mirrored scientific workspace. Local work must remain usable offline, while cloud mirroring supports backup, cross-device access, sharing, and collaboration.
+The stack must support [work across Scient](../product/PRD.md#target-users),
+from a conversation without a project to a repository, a course, or a
+research project. Local work must remain usable offline. Cloud mirroring
+should support backup, cross-device access, sharing, and collaboration.
+Distinguish conversation sync from proposed project-file mirroring in
+line with the [PRD](../product/PRD.md#core-product-surfaces).
 
 The stack must support:
 
@@ -63,7 +68,7 @@ The stack must support:
 - source-grounded scientific records
 - clear human review of high-impact changes
 
-The core architectural rule is:
+For scientific work, preserve the existing principle of ownership.
 
 > Scient owns scientific truth. Agents and infrastructure serve that truth.
 
